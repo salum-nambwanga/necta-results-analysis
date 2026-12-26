@@ -1,0 +1,73 @@
+"exam","year","centre","school","sex","div1","div2","div3","div4","div0"
+"CSEE",2024,"S2192","Kimadoi","Girls",2,18,30,37,1
+"CSEE",2024,"S2192","Kimadoi","Boys",6,19,16,19,0
+"CSEE",2025,"S2192","Kimadoi","Girls",8,13,21,40,1
+"CSEE",2025,"S2192","Kimadoi","Boys",8,15,22,22,0
+"FTNA",2022,"S2192","Kimadoi","Girls",2,7,10,79,14
+"FTNA",2022,"S2192","Kimadoi","Boys",8,6,18,53,9
+"FTNA",2023,"S2192","Kimadoi","Girls",4,6,6,78,26
+"FTNA",2023,"S2192","Kimadoi","Boys",7,7,15,64,25
+"FTNA",2024,"S2192","Kimadoi","Girls",4,8,15,79,8
+"FTNA",2024,"S2192","Kimadoi","Boys",9,9,12,56,13
+"FTNA",2025,"S1032","Itigi","Girls",0,5,14,106,22
+"FTNA",2025,"S1032","Itigi","Boys",2,4,23,68,29
+"FTNA",2025,"S1096","Mitundu","Girls",1,6,4,54,26
+"FTNA",2025,"S1096","Mitundu","Boys",11,9,16,33,4
+"FTNA",2025,"S2192","Kimadoi","Girls",2,7,16,67,11
+"FTNA",2025,"S2192","Kimadoi","Boys",7,9,18,31,9
+"FTNA",2025,"S2795","Rungwa","Girls",0,0,2,8,0
+"FTNA",2025,"S2795","Rungwa","Boys",1,4,6,10,1
+"FTNA",2025,"S2796","Sanjaranda","Girls",0,3,7,24,0
+"FTNA",2025,"S2796","Sanjaranda","Boys",2,3,7,20,4
+"FTNA",2025,"S2797","Ipamuda","Girls",0,5,10,19,0
+"FTNA",2025,"S2797","Ipamuda","Boys",4,6,9,6,0
+"FTNA",2025,"S2798","Idodyandole","Girls",1,5,4,5,0
+"FTNA",2025,"S2798","Idodyandole","Boys",8,5,3,6,0
+"FTNA",2025,"S2799","Kamenyanga","Girls",0,1,9,22,0
+"FTNA",2025,"S2799","Kamenyanga","Boys",0,3,7,24,4
+"FTNA",2025,"S4865","Handu","Girls",0,1,1,39,7
+"FTNA",2025,"S4865","Handu","Boys",0,2,5,15,3
+"FTNA",2025,"S5072","Mgandu","Girls",0,1,7,29,8
+"FTNA",2025,"S5072","Mgandu","Boys",10,4,11,28,3
+"FTNA",2025,"S5073","Kalekwa","Girls",0,3,7,13,1
+"FTNA",2025,"S5073","Kalekwa","Boys",4,0,4,5,0
+"FTNA",2025,"S5371","Margareta Naseau","Girls",52,1,0,0,0
+"FTNA",2025,"S5371","Margareta Naseau","Boys",48,1,0,0,0
+"FTNA",2025,"S7011","Mwamagembe","Girls",0,0,1,22,7
+"FTNA",2025,"S7011","Mwamagembe","Boys",2,1,2,7,4
+"FTNA",2025,"S7012","Kitaraka","Girls",0,1,2,24,4
+"FTNA",2025,"S7012","Kitaraka","Boys",1,1,1,12,1
+"FTNA",2025,"S7158","Itigi Majengo","Girls",4,12,21,68,13
+"FTNA",2025,"S7158","Itigi Majengo","Boys",9,7,18,50,7
+"FTNA",2026,"S1032","Itigi","Girls",3,3,12,104,6
+"FTNA",2026,"S1032","Itigi","Boys",1,4,14,66,10
+"FTNA",2026,"S1096","Mitundu","Girls",2,5,10,43,6
+"FTNA",2026,"S1096","Mitundu","Boys",5,3,10,22,3
+"FTNA",2026,"S2192","Kimadoi","Girls",7,10,29,56,6
+"FTNA",2026,"S2192","Kimadoi","Boys",8,7,9,49,4
+"FTNA",2026,"S2795","Rungwa","Girls",1,3,2,9,0
+"FTNA",2026,"S2795","Rungwa","Boys",2,4,6,9,0
+"FTNA",2026,"S2796","Sanjaranda","Girls",0,4,10,32,2
+"FTNA",2026,"S2796","Sanjaranda","Boys",3,3,10,20,8
+"FTNA",2026,"S2797","Ipamuda","Girls",1,4,9,7,0
+"FTNA",2026,"S2797","Ipamuda","Boys",0,7,6,4,1
+"FTNA",2026,"S2798","Idodyandole","Girls",0,2,2,16,1
+"FTNA",2026,"S2798","Idodyandole","Boys",2,3,4,12,0
+"FTNA",2026,"S2799","Kamenyanga","Girls",2,1,6,26,0
+"FTNA",2026,"S2799","Kamenyanga","Boys",3,4,7,14,0
+"FTNA",2026,"S4865","Handu","Girls",0,2,7,20,0
+"FTNA",2026,"S4865","Handu","Boys",0,5,0,10,0
+"FTNA",2026,"S5072","Mgandu","Girls",0,1,5,24,3
+"FTNA",2026,"S5072","Mgandu","Boys",5,3,7,21,2
+"FTNA",2026,"S5073","Kalekwa","Girls",0,1,11,38,1
+"FTNA",2026,"S5073","Kalekwa","Boys",9,5,7,16,1
+"FTNA",2026,"S5371","Margareta Naseau","Girls",38,2,1,0,0
+"FTNA",2026,"S5371","Margareta Naseau","Boys",59,7,0,0,0
+"FTNA",2026,"S7011","Mwamagembe","Girls",0,0,1,14,4
+"FTNA",2026,"S7011","Mwamagembe","Boys",2,0,2,7,0
+"FTNA",2026,"S7012","Kitaraka","Girls",0,1,2,10,0
+"FTNA",2026,"S7012","Kitaraka","Boys",3,6,3,0,0
+"FTNA",2026,"S7158","Itigi Majengo","Girls",3,1,4,37,2
+"FTNA",2026,"S7158","Itigi Majengo","Boys",4,2,7,20,5
+"FTNA",2026,"S7593","Kalangali","Girls",0,1,1,9,0
+"FTNA",2026,"S7593","Kalangali","Boys",6,2,4,3,0

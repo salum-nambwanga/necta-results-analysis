@@ -1,0 +1,143 @@
+"exam","year","school","subject","sex","sat","passed"
+"FTNA",2022,"Kimadoi","Biology","Boys",94,47
+"FTNA",2023,"Kimadoi","Biology","Boys",112,63
+"CSEE",2024,"Kimadoi","Biology","Boys",60,56
+"FTNA",2024,"Kimadoi","Biology","Boys",99,37
+"CSEE",2025,"Kimadoi","Biology","Boys",67,50
+"FTNA",2025,"Kimadoi","Biology","Boys",74,36
+"FTNA",2026,"Kimadoi","Biology","Boys",76,22
+"FTNA",2026,"Kimadoi","Business Studies","Boys",76,48
+"FTNA",2022,"Kimadoi","Chemistry","Boys",94,53
+"FTNA",2023,"Kimadoi","Chemistry","Boys",117,26
+"CSEE",2024,"Kimadoi","Chemistry","Boys",27,27
+"FTNA",2024,"Kimadoi","Chemistry","Boys",99,30
+"CSEE",2025,"Kimadoi","Chemistry","Boys",23,23
+"FTNA",2025,"Kimadoi","Chemistry","Boys",74,35
+"FTNA",2026,"Kimadoi","Chemistry","Boys",76,10
+"FTNA",2022,"Kimadoi","Civics","Boys",94,29
+"FTNA",2023,"Kimadoi","Civics","Boys",113,43
+"CSEE",2024,"Kimadoi","Civics","Boys",60,57
+"FTNA",2024,"Kimadoi","Civics","Boys",99,41
+"CSEE",2025,"Kimadoi","Civics","Boys",67,61
+"FTNA",2025,"Kimadoi","Civics","Boys",74,45
+"FTNA",2022,"Kimadoi","English","Boys",94,53
+"FTNA",2023,"Kimadoi","English","Boys",113,63
+"CSEE",2024,"Kimadoi","English","Boys",60,59
+"FTNA",2024,"Kimadoi","English","Boys",99,75
+"CSEE",2025,"Kimadoi","English","Boys",67,56
+"FTNA",2025,"Kimadoi","English","Boys",74,59
+"FTNA",2026,"Kimadoi","English","Boys",76,54
+"FTNA",2022,"Kimadoi","Geography","Boys",94,70
+"FTNA",2023,"Kimadoi","Geography","Boys",113,54
+"CSEE",2024,"Kimadoi","Geography","Boys",60,53
+"FTNA",2024,"Kimadoi","Geography","Boys",99,65
+"CSEE",2025,"Kimadoi","Geography","Boys",67,64
+"FTNA",2025,"Kimadoi","Geography","Boys",74,50
+"FTNA",2026,"Kimadoi","Geography","Boys",76,41
+"FTNA",2022,"Kimadoi","History","Boys",94,70
+"FTNA",2023,"Kimadoi","History","Boys",112,41
+"CSEE",2024,"Kimadoi","History","Boys",60,59
+"FTNA",2024,"Kimadoi","History","Boys",99,57
+"CSEE",2025,"Kimadoi","History","Boys",67,67
+"FTNA",2025,"Kimadoi","History","Boys",74,58
+"FTNA",2026,"Kimadoi","History","Boys",40,23
+"FTNA",2026,"Kimadoi","History of Tanzania and Ethics","Boys",76,58
+"FTNA",2022,"Kimadoi","Islamic Knowledge","Boys",31,17
+"FTNA",2023,"Kimadoi","Islamic Knowledge","Boys",42,22
+"CSEE",2024,"Kimadoi","Islamic Knowledge","Boys",22,22
+"FTNA",2024,"Kimadoi","Islamic Knowledge","Boys",44,20
+"CSEE",2025,"Kimadoi","Islamic Knowledge","Boys",34,34
+"FTNA",2025,"Kimadoi","Islamic Knowledge","Boys",37,26
+"FTNA",2026,"Kimadoi","Islamic Knowledge","Boys",28,12
+"FTNA",2022,"Kimadoi","Kiswahili","Boys",94,93
+"FTNA",2023,"Kimadoi","Kiswahili","Boys",117,110
+"CSEE",2024,"Kimadoi","Kiswahili","Boys",60,60
+"FTNA",2024,"Kimadoi","Kiswahili","Boys",99,98
+"CSEE",2025,"Kimadoi","Kiswahili","Boys",67,67
+"FTNA",2025,"Kimadoi","Kiswahili","Boys",74,69
+"FTNA",2026,"Kimadoi","Kiswahili","Boys",76,75
+"FTNA",2022,"Kimadoi","Mathematics","Boys",94,13
+"FTNA",2023,"Kimadoi","Mathematics","Boys",115,29
+"CSEE",2024,"Kimadoi","Mathematics","Boys",60,13
+"FTNA",2024,"Kimadoi","Mathematics","Boys",99,21
+"CSEE",2025,"Kimadoi","Mathematics","Boys",67,20
+"FTNA",2025,"Kimadoi","Mathematics","Boys",74,26
+"FTNA",2026,"Kimadoi","Mathematics","Boys",76,15
+"FTNA",2022,"Kimadoi","Physics","Boys",94,19
+"FTNA",2023,"Kimadoi","Physics","Boys",104,21
+"CSEE",2024,"Kimadoi","Physics","Boys",21,17
+"FTNA",2024,"Kimadoi","Physics","Boys",99,33
+"CSEE",2025,"Kimadoi","Physics","Boys",23,23
+"FTNA",2025,"Kimadoi","Physics","Boys",74,30
+"FTNA",2026,"Kimadoi","Physics","Boys",76,13
+"FTNA",2022,"Kimadoi","Biology","Girls",112,43
+"FTNA",2023,"Kimadoi","Biology","Girls",120,48
+"CSEE",2024,"Kimadoi","Biology","Girls",88,73
+"FTNA",2024,"Kimadoi","Biology","Girls",114,34
+"CSEE",2025,"Kimadoi","Biology","Girls",83,63
+"FTNA",2025,"Kimadoi","Biology","Girls",103,31
+"FTNA",2026,"Kimadoi","Biology","Girls",108,32
+"FTNA",2026,"Kimadoi","Business Studies","Girls",108,77
+"FTNA",2022,"Kimadoi","Chemistry","Girls",112,48
+"FTNA",2023,"Kimadoi","Chemistry","Girls",120,22
+"CSEE",2024,"Kimadoi","Chemistry","Girls",24,24
+"FTNA",2024,"Kimadoi","Chemistry","Girls",114,34
+"CSEE",2025,"Kimadoi","Chemistry","Girls",20,20
+"FTNA",2025,"Kimadoi","Chemistry","Girls",103,17
+"FTNA",2026,"Kimadoi","Chemistry","Girls",108,6
+"FTNA",2022,"Kimadoi","Civics","Girls",112,25
+"FTNA",2023,"Kimadoi","Civics","Girls",120,39
+"CSEE",2024,"Kimadoi","Civics","Girls",88,83
+"FTNA",2024,"Kimadoi","Civics","Girls",114,53
+"CSEE",2025,"Kimadoi","Civics","Girls",83,75
+"FTNA",2025,"Kimadoi","Civics","Girls",103,51
+"FTNA",2022,"Kimadoi","English","Girls",112,42
+"FTNA",2023,"Kimadoi","English","Girls",120,65
+"CSEE",2024,"Kimadoi","English","Girls",88,77
+"FTNA",2024,"Kimadoi","English","Girls",114,89
+"CSEE",2025,"Kimadoi","English","Girls",83,55
+"FTNA",2025,"Kimadoi","English","Girls",103,75
+"FTNA",2026,"Kimadoi","English","Girls",108,76
+"FTNA",2022,"Kimadoi","Geography","Girls",112,58
+"FTNA",2023,"Kimadoi","Geography","Girls",120,40
+"CSEE",2024,"Kimadoi","Geography","Girls",88,73
+"FTNA",2024,"Kimadoi","Geography","Girls",114,68
+"CSEE",2025,"Kimadoi","Geography","Girls",83,76
+"FTNA",2025,"Kimadoi","Geography","Girls",103,35
+"FTNA",2026,"Kimadoi","Geography","Girls",108,63
+"FTNA",2022,"Kimadoi","History","Girls",112,61
+"FTNA",2023,"Kimadoi","History","Girls",120,24
+"CSEE",2024,"Kimadoi","History","Girls",88,86
+"FTNA",2024,"Kimadoi","History","Girls",114,58
+"CSEE",2025,"Kimadoi","History","Girls",83,80
+"FTNA",2025,"Kimadoi","History","Girls",103,54
+"FTNA",2026,"Kimadoi","History","Girls",68,39
+"FTNA",2026,"Kimadoi","History of Tanzania and Ethics","Girls",108,76
+"FTNA",2022,"Kimadoi","Islamic Knowledge","Girls",41,18
+"FTNA",2023,"Kimadoi","Islamic Knowledge","Girls",53,31
+"CSEE",2024,"Kimadoi","Islamic Knowledge","Girls",33,31
+"FTNA",2024,"Kimadoi","Islamic Knowledge","Girls",54,26
+"CSEE",2025,"Kimadoi","Islamic Knowledge","Girls",37,36
+"FTNA",2025,"Kimadoi","Islamic Knowledge","Girls",49,25
+"FTNA",2026,"Kimadoi","Islamic Knowledge","Girls",37,28
+"FTNA",2022,"Kimadoi","Kiswahili","Girls",112,109
+"FTNA",2023,"Kimadoi","Kiswahili","Girls",120,118
+"CSEE",2024,"Kimadoi","Kiswahili","Girls",88,88
+"FTNA",2024,"Kimadoi","Kiswahili","Girls",114,113
+"CSEE",2025,"Kimadoi","Kiswahili","Girls",83,83
+"FTNA",2025,"Kimadoi","Kiswahili","Girls",103,101
+"FTNA",2026,"Kimadoi","Kiswahili","Girls",108,107
+"FTNA",2022,"Kimadoi","Mathematics","Girls",112,4
+"FTNA",2023,"Kimadoi","Mathematics","Girls",120,19
+"CSEE",2024,"Kimadoi","Mathematics","Girls",88,11
+"FTNA",2024,"Kimadoi","Mathematics","Girls",114,10
+"CSEE",2025,"Kimadoi","Mathematics","Girls",83,14
+"FTNA",2025,"Kimadoi","Mathematics","Girls",103,13
+"FTNA",2026,"Kimadoi","Mathematics","Girls",108,15
+"FTNA",2022,"Kimadoi","Physics","Girls",112,8
+"FTNA",2023,"Kimadoi","Physics","Girls",120,12
+"CSEE",2024,"Kimadoi","Physics","Girls",19,15
+"FTNA",2024,"Kimadoi","Physics","Girls",114,30
+"CSEE",2025,"Kimadoi","Physics","Girls",20,20
+"FTNA",2025,"Kimadoi","Physics","Girls",103,13
+"FTNA",2026,"Kimadoi","Physics","Girls",108,9

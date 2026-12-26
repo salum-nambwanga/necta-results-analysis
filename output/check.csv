@@ -1,0 +1,502 @@
+"exam","year","area","sex","measure","report","reported","decimals","value","match"
+"FTNA",2025,"Handu","All","div1_3_pct","2025 and 2026",12.3,1,12.328767,TRUE
+"FTNA",2025,"Handu","All","gpa","2025 and 2026",4.1865,4,4.1865,TRUE
+"FTNA",2025,"Handu","All","pass_pct","2025 and 2026",86.3,1,86.30137,TRUE
+"FTNA",2025,"Idodyandole","All","div1_3_pct","2025 and 2026",70.3,1,70.27027,TRUE
+"FTNA",2025,"Idodyandole","All","gpa","2025 and 2026",2.9474,4,2.9474,TRUE
+"FTNA",2025,"Idodyandole","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2025,"Ipamuda","All","div1_3_pct","2025 and 2026",57.6,1,57.627119,TRUE
+"FTNA",2025,"Ipamuda","All","gpa","2025 and 2026",3.4119,4,3.4119,TRUE
+"FTNA",2025,"Ipamuda","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2025,"Itigi","All","div1_3_pct","2025 and 2026",17.6,1,17.582418,TRUE
+"FTNA",2025,"Itigi","All","gpa","2025 and 2026",4.1941,4,4.1941,TRUE
+"FTNA",2025,"Itigi","All","pass_pct","2025 and 2026",81.3,1,81.318681,TRUE
+"FTNA",2025,"Itigi DC","All","absent_pct","2025 and 2026",18.7,1,18.685497,TRUE
+"FTNA",2025,"Itigi DC","All","div0_pct","2025 and 2026",11.2,1,11.222445,TRUE
+"FTNA",2025,"Itigi DC","All","div1_3_pct","2025 and 2026",34.3,1,34.335337,TRUE
+"FTNA",2025,"Itigi DC","All","div1_pct","2025 and 2026",11.3,1,11.289245,TRUE
+"FTNA",2025,"Itigi DC","All","div2_pct","2025 and 2026",7.3,1,7.348029,TRUE
+"FTNA",2025,"Itigi DC","All","div3_pct","2025 and 2026",15.7,1,15.698063,TRUE
+"FTNA",2025,"Itigi DC","All","div4_pct","2025 and 2026",54.4,1,54.442218,TRUE
+"FTNA",2025,"Itigi DC","All","gpa","2025 and 2026",3.7472,4,3.747165,TRUE
+"FTNA",2025,"Itigi DC","All","pass_pct","2025 and 2026",88.8,1,88.777555,TRUE
+"FTNA",2025,"Itigi DC","All","sat","2025 and 2026",1497,0,1497,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: Biology","2025 and 2026",46.3,1,46.292585,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: Chemistry","2025 and 2026",38.8,1,38.770053,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: English","2025 and 2026",75.4,1,75.350701,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: Geography","2025 and 2026",58,1,58.049432,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: History","2025 and 2026",58,1,58.02139,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: Islamic Knowledge","2025 and 2026",52.1,1,52.061856,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: Kiswahili","2025 and 2026",97,1,96.993988,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: Mathematics","2025 and 2026",26.2,1,26.185705,TRUE
+"FTNA",2025,"Itigi DC","All","subject_pass_pct: Physics","2025 and 2026",27.7,1,27.673797,TRUE
+"FTNA",2025,"Itigi DC","Boys","div1_3_pct","2025 and 2026",43.7,1,43.695015,TRUE
+"FTNA",2025,"Itigi DC","Girls","div1_3_pct","2025 and 2026",26.5,1,26.503067,TRUE
+"FTNA",2025,"Itigi Majengo","All","div1_3_pct","2025 and 2026",34,1,33.971292,TRUE
+"FTNA",2025,"Itigi Majengo","All","gpa","2025 and 2026",3.848,4,3.848,TRUE
+"FTNA",2025,"Itigi Majengo","All","pass_pct","2025 and 2026",90.4,1,90.430622,TRUE
+"FTNA",2025,"Kalekwa","All","div1_3_pct","2025 and 2026",48.6,1,48.648649,TRUE
+"FTNA",2025,"Kalekwa","All","gpa","2025 and 2026",3.5553,4,3.5553,TRUE
+"FTNA",2025,"Kalekwa","All","pass_pct","2025 and 2026",97.3,1,97.297297,TRUE
+"FTNA",2025,"Kamenyanga","All","div1_3_pct","2025 and 2026",28.6,1,28.571429,TRUE
+"FTNA",2025,"Kamenyanga","All","gpa","2025 and 2026",3.975,4,3.975,TRUE
+"FTNA",2025,"Kamenyanga","All","pass_pct","2025 and 2026",94.3,1,94.285714,TRUE
+"FTNA",2025,"Kimadoi","All","absent_pct","2025 and 2026",9.2,1,9.230769,TRUE
+"FTNA",2025,"Kimadoi","All","div0_pct","2025 and 2026",11.3,1,11.299435,TRUE
+"FTNA",2025,"Kimadoi","All","div1_3_pct","2025 and 2026",33.3,1,33.333333,TRUE
+"FTNA",2025,"Kimadoi","All","div1_pct","2025 and 2026",5.1,1,5.084746,TRUE
+"FTNA",2025,"Kimadoi","All","div2_pct","2025 and 2026",9,1,9.039548,TRUE
+"FTNA",2025,"Kimadoi","All","div3_pct","2025 and 2026",19.2,1,19.20904,TRUE
+"FTNA",2025,"Kimadoi","All","div4_pct","2025 and 2026",55.4,1,55.367232,TRUE
+"FTNA",2025,"Kimadoi","All","gpa","2025 and 2026",3.8745,4,3.8745,TRUE
+"FTNA",2025,"Kimadoi","All","pass_pct","2025 and 2026",88.7,1,88.700565,TRUE
+"FTNA",2025,"Kimadoi","All","rank_gpa","2025 and 2026",9,0,9,TRUE
+"FTNA",2025,"Kimadoi","All","sat","2025 and 2026",177,0,177,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Biology","2025 and 2026",37.9,1,37.853107,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Chemistry","2025 and 2026",29.4,1,29.378531,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: English","2025 and 2026",75.7,1,75.706215,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Geography","2025 and 2026",48,1,48.022599,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: History","2025 and 2026",63.3,1,63.276836,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Islamic Knowledge","2025 and 2026",59.3,1,59.302326,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Kiswahili","2025 and 2026",96,1,96.045198,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Mathematics","2025 and 2026",22,1,22.033898,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Physics","2025 and 2026",24.3,1,24.293785,TRUE
+"FTNA",2025,"Kimadoi","Boys","div1_3_pct","2025 and 2026",45.9,1,45.945946,TRUE
+"FTNA",2025,"Kimadoi","Boys","subject_pass_pct: Biology","2025 and 2026",48.6,1,48.648649,TRUE
+"FTNA",2025,"Kimadoi","Boys","subject_pass_pct: Chemistry","2025 and 2026",47.3,1,47.297297,TRUE
+"FTNA",2025,"Kimadoi","Boys","subject_pass_pct: Geography","2025 and 2026",67.6,1,67.567568,TRUE
+"FTNA",2025,"Kimadoi","Boys","subject_pass_pct: Mathematics","2025 and 2026",35.1,1,35.135135,TRUE
+"FTNA",2025,"Kimadoi","Boys","subject_pass_pct: Physics","2025 and 2026",40.5,1,40.540541,TRUE
+"FTNA",2025,"Kimadoi","Girls","div1_3_pct","2025 and 2026",24.3,1,24.271845,TRUE
+"FTNA",2025,"Kimadoi","Girls","subject_pass_pct: Biology","2025 and 2026",30.1,1,30.097087,TRUE
+"FTNA",2025,"Kimadoi","Girls","subject_pass_pct: Chemistry","2025 and 2026",16.5,1,16.504854,TRUE
+"FTNA",2025,"Kimadoi","Girls","subject_pass_pct: Geography","2025 and 2026",34,1,33.980583,TRUE
+"FTNA",2025,"Kimadoi","Girls","subject_pass_pct: Mathematics","2025 and 2026",12.6,1,12.621359,TRUE
+"FTNA",2025,"Kimadoi","Girls","subject_pass_pct: Physics","2025 and 2026",12.6,1,12.621359,TRUE
+"FTNA",2025,"Kitaraka","All","div1_3_pct","2025 and 2026",12.8,1,12.765957,TRUE
+"FTNA",2025,"Kitaraka","All","gpa","2025 and 2026",4.1158,4,4.1158,TRUE
+"FTNA",2025,"Kitaraka","All","pass_pct","2025 and 2026",89.4,1,89.361702,TRUE
+"FTNA",2025,"Margareta Naseau","All","div1_3_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2025,"Margareta Naseau","All","gpa","2025 and 2026",1.5869,4,1.5869,TRUE
+"FTNA",2025,"Margareta Naseau","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2025,"Mgandu","All","div1_3_pct","2025 and 2026",32.7,1,32.673267,TRUE
+"FTNA",2025,"Mgandu","All","gpa","2025 and 2026",3.7932,4,3.7932,TRUE
+"FTNA",2025,"Mgandu","All","pass_pct","2025 and 2026",89.1,1,89.108911,TRUE
+"FTNA",2025,"Mitundu","All","div1_3_pct","2025 and 2026",28.7,1,28.658537,TRUE
+"FTNA",2025,"Mitundu","All","gpa","2025 and 2026",3.9232,4,3.9232,TRUE
+"FTNA",2025,"Mitundu","All","pass_pct","2025 and 2026",81.7,1,81.707317,TRUE
+"FTNA",2025,"Mwamagembe","All","div1_3_pct","2025 and 2026",13,1,13.043478,TRUE
+"FTNA",2025,"Mwamagembe","All","gpa","2025 and 2026",4.2295,4,4.2295,TRUE
+"FTNA",2025,"Mwamagembe","All","pass_pct","2025 and 2026",76.1,1,76.086957,TRUE
+"FTNA",2025,"Rungwa","All","div1_3_pct","2025 and 2026",40.6,1,40.625,TRUE
+"FTNA",2025,"Rungwa","All","gpa","2025 and 2026",3.7355,4,3.7355,TRUE
+"FTNA",2025,"Rungwa","All","pass_pct","2025 and 2026",96.9,1,96.875,TRUE
+"FTNA",2025,"Sanjaranda","All","div1_3_pct","2025 and 2026",31.4,1,31.428571,TRUE
+"FTNA",2025,"Sanjaranda","All","gpa","2025 and 2026",3.8675,4,3.8675,TRUE
+"FTNA",2025,"Sanjaranda","All","pass_pct","2025 and 2026",94.3,1,94.285714,TRUE
+"FTNA",2026,"Handu","All","div1_3_pct","2025 and 2026",31.8,1,31.818182,TRUE
+"FTNA",2026,"Handu","All","gpa","2025 and 2026",3.8063,4,3.8063,TRUE
+"FTNA",2026,"Handu","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2026,"Idodyandole","All","div1_3_pct","2025 and 2026",31,1,30.952381,TRUE
+"FTNA",2026,"Idodyandole","All","gpa","2025 and 2026",3.7528,4,3.7528,TRUE
+"FTNA",2026,"Idodyandole","All","pass_pct","2025 and 2026",97.6,1,97.619048,TRUE
+"FTNA",2026,"Ipamuda","All","div1_3_pct","2025 and 2026",69.2,1,69.230769,TRUE
+"FTNA",2026,"Ipamuda","All","gpa","2025 and 2026",3.3083,4,3.3083,TRUE
+"FTNA",2026,"Ipamuda","All","pass_pct","2025 and 2026",97.4,1,97.435897,TRUE
+"FTNA",2026,"Itigi","All","div1_3_pct","2025 and 2026",16.6,1,16.591928,TRUE
+"FTNA",2026,"Itigi","All","gpa","2025 and 2026",4.068,4,4.068,TRUE
+"FTNA",2026,"Itigi","All","pass_pct","2025 and 2026",92.8,1,92.825112,TRUE
+"FTNA",2026,"Itigi DC","All","absent_pct","2025 and 2026",10.3,1,10.339943,TRUE
+"FTNA",2026,"Itigi DC","All","div0_pct","2025 and 2026",5.1,1,5.134281,TRUE
+"FTNA",2026,"Itigi DC","All","div1_3_pct","2025 and 2026",38.2,1,38.151659,TRUE
+"FTNA",2026,"Itigi DC","All","div1_pct","2025 and 2026",13.3,1,13.349131,TRUE
+"FTNA",2026,"Itigi DC","All","div2_pct","2025 and 2026",8.4,1,8.372828,TRUE
+"FTNA",2026,"Itigi DC","All","div3_pct","2025 and 2026",16.4,1,16.4297,TRUE
+"FTNA",2026,"Itigi DC","All","div4_pct","2025 and 2026",56.7,1,56.71406,TRUE
+"FTNA",2026,"Itigi DC","All","gpa","2025 and 2026",3.6053,4,3.605282,TRUE
+"FTNA",2026,"Itigi DC","All","pass_pct","2025 and 2026",94.9,1,94.865719,TRUE
+"FTNA",2026,"Itigi DC","All","sat","2025 and 2026",1266,0,1266,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Biology","2025 and 2026",40.7,1,40.700809,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Business Studies","2025 and 2026",61.9,1,61.897233,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Chemistry","2025 and 2026",23.5,1,23.480334,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: English","2025 and 2026",69.2,1,69.16996,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Geography","2025 and 2026",58.2,1,58.227848,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: History","2025 and 2026",61.3,1,61.327561,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: History of Tanzania and Ethics","2025 and 2026",76.3,1,76.284585,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Islamic Knowledge","2025 and 2026",64.7,1,64.705882,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Kiswahili","2025 and 2026",98.7,1,98.733175,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Mathematics","2025 and 2026",22.2,1,22.213439,TRUE
+"FTNA",2026,"Itigi DC","All","subject_pass_pct: Physics","2025 and 2026",45.3,1,45.297806,TRUE
+"FTNA",2026,"Itigi DC","Boys","div1_3_pct","2025 and 2026",47.1,1,47.068966,TRUE
+"FTNA",2026,"Itigi DC","Girls","div1_3_pct","2025 and 2026",30.6,1,30.612245,TRUE
+"FTNA",2026,"Itigi Majengo","All","div1_3_pct","2025 and 2026",24.7,1,24.705882,TRUE
+"FTNA",2026,"Itigi Majengo","All","gpa","2025 and 2026",3.8713,4,3.8713,TRUE
+"FTNA",2026,"Itigi Majengo","All","pass_pct","2025 and 2026",91.8,1,91.764706,TRUE
+"FTNA",2026,"Kalangali","All","div1_3_pct","2025 and 2026",53.8,1,53.846154,TRUE
+"FTNA",2026,"Kalangali","All","gpa","2025 and 2026",3.2359,4,3.2359,TRUE
+"FTNA",2026,"Kalangali","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2026,"Kalekwa","All","div1_3_pct","2025 and 2026",37.1,1,37.078652,TRUE
+"FTNA",2026,"Kalekwa","All","gpa","2025 and 2026",3.6333,4,3.6333,TRUE
+"FTNA",2026,"Kalekwa","All","pass_pct","2025 and 2026",97.8,1,97.752809,TRUE
+"FTNA",2026,"Kamenyanga","All","div1_3_pct","2025 and 2026",36.5,1,36.507937,TRUE
+"FTNA",2026,"Kamenyanga","All","gpa","2025 and 2026",3.6975,4,3.6975,TRUE
+"FTNA",2026,"Kamenyanga","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2026,"Kimadoi","All","absent_pct","2025 and 2026",8.4,1,8.415842,TRUE
+"FTNA",2026,"Kimadoi","All","div0_pct","2025 and 2026",5.4,1,5.405405,TRUE
+"FTNA",2026,"Kimadoi","All","div1_3_pct","2025 and 2026",37.8,1,37.837838,TRUE
+"FTNA",2026,"Kimadoi","All","div1_pct","2025 and 2026",8.1,1,8.108108,TRUE
+"FTNA",2026,"Kimadoi","All","div2_pct","2025 and 2026",9.2,1,9.189189,TRUE
+"FTNA",2026,"Kimadoi","All","div3_pct","2025 and 2026",20.5,1,20.540541,TRUE
+"FTNA",2026,"Kimadoi","All","div4_pct","2025 and 2026",56.8,1,56.756757,TRUE
+"FTNA",2026,"Kimadoi","All","gpa","2025 and 2026",3.7761,4,3.7761,TRUE
+"FTNA",2026,"Kimadoi","All","pass_pct","2025 and 2026",94.6,1,94.594595,TRUE
+"FTNA",2026,"Kimadoi","All","sat","2025 and 2026",185,0,185,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Biology","2025 and 2026",29.3,1,29.347826,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Business Studies","2025 and 2026",67.9,1,67.934783,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Chemistry","2025 and 2026",8.7,1,8.695652,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: English","2025 and 2026",70.7,1,70.652174,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Geography","2025 and 2026",56.5,1,56.521739,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: History","2025 and 2026",57.4,1,57.407407,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: History of Tanzania and Ethics","2025 and 2026",72.8,1,72.826087,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Islamic Knowledge","2025 and 2026",61.5,1,61.538462,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Kiswahili","2025 and 2026",98.9,1,98.913043,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Mathematics","2025 and 2026",16.3,1,16.304348,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Physics","2025 and 2026",12,1,11.956522,TRUE
+"FTNA",2026,"Kimadoi","Boys","div1_3_pct","2025 and 2026",31.2,1,31.168831,TRUE
+"FTNA",2026,"Kimadoi","Boys","subject_pass_pct: Biology","2025 and 2026",28.9,1,28.947368,TRUE
+"FTNA",2026,"Kimadoi","Boys","subject_pass_pct: Chemistry","2025 and 2026",13.2,1,13.157895,TRUE
+"FTNA",2026,"Kimadoi","Boys","subject_pass_pct: Geography","2025 and 2026",53.9,1,53.947368,TRUE
+"FTNA",2026,"Kimadoi","Boys","subject_pass_pct: Mathematics","2025 and 2026",19.7,1,19.736842,TRUE
+"FTNA",2026,"Kimadoi","Boys","subject_pass_pct: Physics","2025 and 2026",17.1,1,17.105263,TRUE
+"FTNA",2026,"Kimadoi","Girls","div1_3_pct","2025 and 2026",42.6,1,42.592593,TRUE
+"FTNA",2026,"Kimadoi","Girls","subject_pass_pct: Biology","2025 and 2026",29.6,1,29.62963,TRUE
+"FTNA",2026,"Kimadoi","Girls","subject_pass_pct: Chemistry","2025 and 2026",5.6,1,5.555556,TRUE
+"FTNA",2026,"Kimadoi","Girls","subject_pass_pct: Geography","2025 and 2026",58.3,1,58.333333,TRUE
+"FTNA",2026,"Kimadoi","Girls","subject_pass_pct: Mathematics","2025 and 2026",13.9,1,13.888889,TRUE
+"FTNA",2026,"Kimadoi","Girls","subject_pass_pct: Physics","2025 and 2026",8.3,1,8.333333,TRUE
+"FTNA",2026,"Kitaraka","All","div1_3_pct","2025 and 2026",60,1,60,TRUE
+"FTNA",2026,"Kitaraka","All","gpa","2025 and 2026",3.2058,4,3.2058,TRUE
+"FTNA",2026,"Kitaraka","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2026,"Margareta Naseau","All","div1_3_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2026,"Margareta Naseau","All","gpa","2025 and 2026",1.6369,4,1.6369,TRUE
+"FTNA",2026,"Margareta Naseau","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2026,"Mgandu","All","div1_3_pct","2025 and 2026",29.6,1,29.577465,TRUE
+"FTNA",2026,"Mgandu","All","gpa","2025 and 2026",3.8163,4,3.8163,TRUE
+"FTNA",2026,"Mgandu","All","pass_pct","2025 and 2026",93,1,92.957746,TRUE
+"FTNA",2026,"Mitundu","All","div1_3_pct","2025 and 2026",32.1,1,32.110092,TRUE
+"FTNA",2026,"Mitundu","All","gpa","2025 and 2026",3.8209,4,3.8209,TRUE
+"FTNA",2026,"Mitundu","All","pass_pct","2025 and 2026",91.7,1,91.743119,TRUE
+"FTNA",2026,"Mwamagembe","All","div1_3_pct","2025 and 2026",16.7,1,16.666667,TRUE
+"FTNA",2026,"Mwamagembe","All","gpa","2025 and 2026",4.0348,4,4.0348,TRUE
+"FTNA",2026,"Mwamagembe","All","pass_pct","2025 and 2026",86.7,1,86.666667,TRUE
+"FTNA",2026,"Rungwa","All","div1_3_pct","2025 and 2026",50,1,50,TRUE
+"FTNA",2026,"Rungwa","All","gpa","2025 and 2026",3.4428,4,3.4428,TRUE
+"FTNA",2026,"Rungwa","All","pass_pct","2025 and 2026",100,1,100,TRUE
+"FTNA",2026,"Sanjaranda","All","div1_3_pct","2025 and 2026",32.6,1,32.608696,TRUE
+"FTNA",2026,"Sanjaranda","All","gpa","2025 and 2026",3.8985,4,3.8985,TRUE
+"FTNA",2026,"Sanjaranda","All","pass_pct","2025 and 2026",89.1,1,89.130435,TRUE
+"FTNA",2026,"Handu","All","div0_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Handu","All","div1_3_pct","District 2026",31.8,1,31.818182,TRUE
+"FTNA",2026,"Handu","All","div1_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Handu","All","div2_pct","District 2026",15.9,1,15.909091,TRUE
+"FTNA",2026,"Handu","All","div3_pct","District 2026",15.9,1,15.909091,TRUE
+"FTNA",2026,"Handu","All","div4_pct","District 2026",68.2,1,68.181818,TRUE
+"FTNA",2026,"Handu","All","gpa","District 2026",3.8063,4,3.8063,TRUE
+"FTNA",2026,"Handu","All","pass_pct","District 2026",100,1,100,TRUE
+"FTNA",2026,"Handu","All","sat","District 2026",44,0,44,TRUE
+"FTNA",2026,"Idodyandole","All","div0_pct","District 2026",2.4,1,2.380952,TRUE
+"FTNA",2026,"Idodyandole","All","div1_3_pct","District 2026",31,1,30.952381,TRUE
+"FTNA",2026,"Idodyandole","All","div1_pct","District 2026",4.8,1,4.761905,TRUE
+"FTNA",2026,"Idodyandole","All","div2_pct","District 2026",11.9,1,11.904762,TRUE
+"FTNA",2026,"Idodyandole","All","div3_pct","District 2026",14.3,1,14.285714,TRUE
+"FTNA",2026,"Idodyandole","All","div4_pct","District 2026",66.7,1,66.666667,TRUE
+"FTNA",2026,"Idodyandole","All","gpa","District 2026",3.7528,4,3.7528,TRUE
+"FTNA",2026,"Idodyandole","All","pass_pct","District 2026",97.6,1,97.619048,TRUE
+"FTNA",2026,"Idodyandole","All","sat","District 2026",42,0,42,TRUE
+"FTNA",2026,"Ipamuda","All","div0_pct","District 2026",2.6,1,2.564103,TRUE
+"FTNA",2026,"Ipamuda","All","div1_3_pct","District 2026",69.2,1,69.230769,TRUE
+"FTNA",2026,"Ipamuda","All","div1_pct","District 2026",2.6,1,2.564103,TRUE
+"FTNA",2026,"Ipamuda","All","div2_pct","District 2026",28.2,1,28.205128,TRUE
+"FTNA",2026,"Ipamuda","All","div3_pct","District 2026",38.5,1,38.461538,TRUE
+"FTNA",2026,"Ipamuda","All","div4_pct","District 2026",28.2,1,28.205128,TRUE
+"FTNA",2026,"Ipamuda","All","gpa","District 2026",3.3083,4,3.3083,TRUE
+"FTNA",2026,"Ipamuda","All","pass_pct","District 2026",97.4,1,97.435897,TRUE
+"FTNA",2026,"Ipamuda","All","sat","District 2026",39,0,39,TRUE
+"FTNA",2026,"Itigi","All","div0_pct","District 2026",7.2,1,7.174888,TRUE
+"FTNA",2026,"Itigi","All","div1_3_pct","District 2026",16.6,1,16.591928,TRUE
+"FTNA",2026,"Itigi","All","div1_pct","District 2026",1.8,1,1.793722,TRUE
+"FTNA",2026,"Itigi","All","div2_pct","District 2026",3.1,1,3.139013,TRUE
+"FTNA",2026,"Itigi","All","div3_pct","District 2026",11.7,1,11.659193,TRUE
+"FTNA",2026,"Itigi","All","div4_pct","District 2026",76.2,1,76.233184,TRUE
+"FTNA",2026,"Itigi","All","gpa","District 2026",4.068,4,4.068,TRUE
+"FTNA",2026,"Itigi","All","pass_pct","District 2026",92.8,1,92.825112,TRUE
+"FTNA",2026,"Itigi","All","sat","District 2026",223,0,223,TRUE
+"FTNA",2026,"Itigi DC","All","absent","District 2026",146,0,146,TRUE
+"FTNA",2026,"Itigi DC","All","absent_pct","District 2026",10.3,1,10.339943,TRUE
+"FTNA",2026,"Itigi DC","All","div1","District 2026",169,0,169,TRUE
+"FTNA",2026,"Itigi DC","All","div1_3","District 2026",483,0,483,TRUE
+"FTNA",2026,"Itigi DC","All","div1_3_pct","District 2026",38.15,2,38.151659,TRUE
+"FTNA",2026,"Itigi DC","All","div4","District 2026",718,0,718,TRUE
+"FTNA",2026,"Itigi DC","All","division_gpa","District 2026",3.3191,4,3.319115,TRUE
+"FTNA",2026,"Itigi DC","All","gpa","District 2026",3.6053,4,3.605282,TRUE
+"FTNA",2026,"Itigi DC","All","pass_pct","District 2026",94.87,2,94.865719,TRUE
+"FTNA",2026,"Itigi DC","All","registered","District 2026",1412,0,1412,TRUE
+"FTNA",2026,"Itigi DC","All","sat","District 2026",1266,0,1266,TRUE
+"FTNA",2026,"Itigi DC","All","subject_gpa","District 2026",3.8914,4,3.891449,TRUE
+"FTNA",2026,"Itigi DC without Margareta Naseau","All","div1_3_pct","District 2026",32.4,1,32.44176,TRUE
+"FTNA",2026,"Itigi Majengo","All","div0_pct","District 2026",8.2,1,8.235294,TRUE
+"FTNA",2026,"Itigi Majengo","All","div1_3_pct","District 2026",24.7,1,24.705882,TRUE
+"FTNA",2026,"Itigi Majengo","All","div1_pct","District 2026",8.2,1,8.235294,TRUE
+"FTNA",2026,"Itigi Majengo","All","div2_pct","District 2026",3.5,1,3.529412,TRUE
+"FTNA",2026,"Itigi Majengo","All","div3_pct","District 2026",12.9,1,12.941176,TRUE
+"FTNA",2026,"Itigi Majengo","All","div4_pct","District 2026",67.1,1,67.058824,TRUE
+"FTNA",2026,"Itigi Majengo","All","gpa","District 2026",3.8713,4,3.8713,TRUE
+"FTNA",2026,"Itigi Majengo","All","pass_pct","District 2026",91.8,1,91.764706,TRUE
+"FTNA",2026,"Itigi Majengo","All","sat","District 2026",85,0,85,TRUE
+"FTNA",2026,"Kalangali","All","div0_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Kalangali","All","div1_3_pct","District 2026",53.8,1,53.846154,TRUE
+"FTNA",2026,"Kalangali","All","div1_pct","District 2026",23.1,1,23.076923,TRUE
+"FTNA",2026,"Kalangali","All","div2_pct","District 2026",11.5,1,11.538462,TRUE
+"FTNA",2026,"Kalangali","All","div3_pct","District 2026",19.2,1,19.230769,TRUE
+"FTNA",2026,"Kalangali","All","div4_pct","District 2026",46.2,1,46.153846,TRUE
+"FTNA",2026,"Kalangali","All","gpa","District 2026",3.2359,4,3.2359,TRUE
+"FTNA",2026,"Kalangali","All","pass_pct","District 2026",100,1,100,TRUE
+"FTNA",2026,"Kalangali","All","sat","District 2026",26,0,26,TRUE
+"FTNA",2026,"Kalekwa","All","div0_pct","District 2026",2.2,1,2.247191,TRUE
+"FTNA",2026,"Kalekwa","All","div1_3_pct","District 2026",37.1,1,37.078652,TRUE
+"FTNA",2026,"Kalekwa","All","div1_pct","District 2026",10.1,1,10.11236,TRUE
+"FTNA",2026,"Kalekwa","All","div2_pct","District 2026",6.7,1,6.741573,TRUE
+"FTNA",2026,"Kalekwa","All","div3_pct","District 2026",20.2,1,20.224719,TRUE
+"FTNA",2026,"Kalekwa","All","div4_pct","District 2026",60.7,1,60.674157,TRUE
+"FTNA",2026,"Kalekwa","All","gpa","District 2026",3.6333,4,3.6333,TRUE
+"FTNA",2026,"Kalekwa","All","pass_pct","District 2026",97.8,1,97.752809,TRUE
+"FTNA",2026,"Kalekwa","All","sat","District 2026",89,0,89,TRUE
+"FTNA",2026,"Kamenyanga","All","div0_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Kamenyanga","All","div1_3_pct","District 2026",36.5,1,36.507937,TRUE
+"FTNA",2026,"Kamenyanga","All","div1_pct","District 2026",7.9,1,7.936508,TRUE
+"FTNA",2026,"Kamenyanga","All","div2_pct","District 2026",7.9,1,7.936508,TRUE
+"FTNA",2026,"Kamenyanga","All","div3_pct","District 2026",20.6,1,20.634921,TRUE
+"FTNA",2026,"Kamenyanga","All","div4_pct","District 2026",63.5,1,63.492063,TRUE
+"FTNA",2026,"Kamenyanga","All","gpa","District 2026",3.6975,4,3.6975,TRUE
+"FTNA",2026,"Kamenyanga","All","pass_pct","District 2026",100,1,100,TRUE
+"FTNA",2026,"Kamenyanga","All","sat","District 2026",63,0,63,TRUE
+"FTNA",2026,"Kimadoi","All","div0_pct","District 2026",5.4,1,5.405405,TRUE
+"FTNA",2026,"Kimadoi","All","div1_3_pct","District 2026",37.8,1,37.837838,TRUE
+"FTNA",2026,"Kimadoi","All","div1_pct","District 2026",8.1,1,8.108108,TRUE
+"FTNA",2026,"Kimadoi","All","div2_pct","District 2026",9.2,1,9.189189,TRUE
+"FTNA",2026,"Kimadoi","All","div3_pct","District 2026",20.5,1,20.540541,TRUE
+"FTNA",2026,"Kimadoi","All","div4_pct","District 2026",56.8,1,56.756757,TRUE
+"FTNA",2026,"Kimadoi","All","gpa","District 2026",3.7761,4,3.7761,TRUE
+"FTNA",2026,"Kimadoi","All","pass_pct","District 2026",94.6,1,94.594595,TRUE
+"FTNA",2026,"Kimadoi","All","rank_div1_3","District 2026",6,0,6,TRUE
+"FTNA",2026,"Kimadoi","All","rank_gpa","District 2026",9,0,9,TRUE
+"FTNA",2026,"Kimadoi","All","sat","District 2026",185,0,185,TRUE
+"FTNA",2026,"Kitaraka","All","div0_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Kitaraka","All","div1_3_pct","District 2026",60,1,60,TRUE
+"FTNA",2026,"Kitaraka","All","div1_pct","District 2026",12,1,12,TRUE
+"FTNA",2026,"Kitaraka","All","div2_pct","District 2026",28,1,28,TRUE
+"FTNA",2026,"Kitaraka","All","div3_pct","District 2026",20,1,20,TRUE
+"FTNA",2026,"Kitaraka","All","div4_pct","District 2026",40,1,40,TRUE
+"FTNA",2026,"Kitaraka","All","gpa","District 2026",3.2058,4,3.2058,TRUE
+"FTNA",2026,"Kitaraka","All","pass_pct","District 2026",100,1,100,TRUE
+"FTNA",2026,"Kitaraka","All","sat","District 2026",25,0,25,TRUE
+"FTNA",2026,"Margareta Naseau","All","div0_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Margareta Naseau","All","div1_3_pct","District 2026",100,1,100,TRUE
+"FTNA",2026,"Margareta Naseau","All","div1_pct","District 2026",90.7,1,90.654206,TRUE
+"FTNA",2026,"Margareta Naseau","All","div2_pct","District 2026",8.4,1,8.411215,TRUE
+"FTNA",2026,"Margareta Naseau","All","div3_pct","District 2026",0.9,1,0.934579,TRUE
+"FTNA",2026,"Margareta Naseau","All","div4_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Margareta Naseau","All","gpa","District 2026",1.6369,4,1.6369,TRUE
+"FTNA",2026,"Margareta Naseau","All","pass_pct","District 2026",100,1,100,TRUE
+"FTNA",2026,"Margareta Naseau","All","sat","District 2026",107,0,107,TRUE
+"FTNA",2026,"Margareta Naseau","All","share_of_district_div1_pct","District 2026",57.4,1,57.39645,TRUE
+"FTNA",2026,"Mgandu","All","div0_pct","District 2026",7,1,7.042254,TRUE
+"FTNA",2026,"Mgandu","All","div1_3_pct","District 2026",29.6,1,29.577465,TRUE
+"FTNA",2026,"Mgandu","All","div1_pct","District 2026",7,1,7.042254,TRUE
+"FTNA",2026,"Mgandu","All","div2_pct","District 2026",5.6,1,5.633803,TRUE
+"FTNA",2026,"Mgandu","All","div3_pct","District 2026",16.9,1,16.901408,TRUE
+"FTNA",2026,"Mgandu","All","div4_pct","District 2026",63.4,1,63.380282,TRUE
+"FTNA",2026,"Mgandu","All","gpa","District 2026",3.8163,4,3.8163,TRUE
+"FTNA",2026,"Mgandu","All","pass_pct","District 2026",93,1,92.957746,TRUE
+"FTNA",2026,"Mgandu","All","sat","District 2026",71,0,71,TRUE
+"FTNA",2026,"Mitundu","All","div0_pct","District 2026",8.3,1,8.256881,TRUE
+"FTNA",2026,"Mitundu","All","div1_3_pct","District 2026",32.1,1,32.110092,TRUE
+"FTNA",2026,"Mitundu","All","div1_pct","District 2026",6.4,1,6.422018,TRUE
+"FTNA",2026,"Mitundu","All","div2_pct","District 2026",7.3,1,7.33945,TRUE
+"FTNA",2026,"Mitundu","All","div3_pct","District 2026",18.3,1,18.348624,TRUE
+"FTNA",2026,"Mitundu","All","div4_pct","District 2026",59.6,1,59.633028,TRUE
+"FTNA",2026,"Mitundu","All","gpa","District 2026",3.8209,4,3.8209,TRUE
+"FTNA",2026,"Mitundu","All","pass_pct","District 2026",91.7,1,91.743119,TRUE
+"FTNA",2026,"Mitundu","All","sat","District 2026",109,0,109,TRUE
+"FTNA",2026,"Mwamagembe","All","div0_pct","District 2026",13.3,1,13.333333,TRUE
+"FTNA",2026,"Mwamagembe","All","div1_3_pct","District 2026",16.7,1,16.666667,TRUE
+"FTNA",2026,"Mwamagembe","All","div1_pct","District 2026",6.7,1,6.666667,TRUE
+"FTNA",2026,"Mwamagembe","All","div2_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Mwamagembe","All","div3_pct","District 2026",10,1,10,TRUE
+"FTNA",2026,"Mwamagembe","All","div4_pct","District 2026",70,1,70,TRUE
+"FTNA",2026,"Mwamagembe","All","gpa","District 2026",4.0348,4,4.0348,TRUE
+"FTNA",2026,"Mwamagembe","All","pass_pct","District 2026",86.7,1,86.666667,TRUE
+"FTNA",2026,"Mwamagembe","All","sat","District 2026",30,0,30,TRUE
+"FTNA",2026,"Rungwa","All","div0_pct","District 2026",0,1,0,TRUE
+"FTNA",2026,"Rungwa","All","div1_3_pct","District 2026",50,1,50,TRUE
+"FTNA",2026,"Rungwa","All","div1_pct","District 2026",8.3,1,8.333333,TRUE
+"FTNA",2026,"Rungwa","All","div2_pct","District 2026",19.4,1,19.444444,TRUE
+"FTNA",2026,"Rungwa","All","div3_pct","District 2026",22.2,1,22.222222,TRUE
+"FTNA",2026,"Rungwa","All","div4_pct","District 2026",50,1,50,TRUE
+"FTNA",2026,"Rungwa","All","gpa","District 2026",3.4428,4,3.4428,TRUE
+"FTNA",2026,"Rungwa","All","pass_pct","District 2026",100,1,100,TRUE
+"FTNA",2026,"Rungwa","All","sat","District 2026",36,0,36,TRUE
+"FTNA",2026,"Sanjaranda","All","div0_pct","District 2026",10.9,1,10.869565,TRUE
+"FTNA",2026,"Sanjaranda","All","div1_3_pct","District 2026",32.6,1,32.608696,TRUE
+"FTNA",2026,"Sanjaranda","All","div1_pct","District 2026",3.3,1,3.26087,TRUE
+"FTNA",2026,"Sanjaranda","All","div2_pct","District 2026",7.6,1,7.608696,TRUE
+"FTNA",2026,"Sanjaranda","All","div3_pct","District 2026",21.7,1,21.73913,TRUE
+"FTNA",2026,"Sanjaranda","All","div4_pct","District 2026",56.5,1,56.521739,TRUE
+"FTNA",2026,"Sanjaranda","All","gpa","District 2026",3.8985,4,3.8985,TRUE
+"FTNA",2026,"Sanjaranda","All","pass_pct","District 2026",89.1,1,89.130435,TRUE
+"FTNA",2026,"Sanjaranda","All","sat","District 2026",92,0,92,TRUE
+"FTNA",2022,"Kimadoi","All","absent_pct","Five-year trend",6.4,1,6.363636,TRUE
+"FTNA",2022,"Kimadoi","All","div0","Five-year trend",23,0,23,TRUE
+"FTNA",2022,"Kimadoi","All","div1","Five-year trend",10,0,10,TRUE
+"FTNA",2022,"Kimadoi","All","div1_3_pct","Five-year trend",24.8,1,24.757282,TRUE
+"FTNA",2022,"Kimadoi","All","div2","Five-year trend",13,0,13,TRUE
+"FTNA",2022,"Kimadoi","All","div3","Five-year trend",28,0,28,TRUE
+"FTNA",2022,"Kimadoi","All","div4","Five-year trend",132,0,132,TRUE
+"FTNA",2022,"Kimadoi","All","gpa","Five-year trend",3.9727,4,3.9727,TRUE
+"FTNA",2022,"Kimadoi","All","pass_pct","Five-year trend",88.8,1,88.834951,TRUE
+"FTNA",2022,"Kimadoi","All","sat","Five-year trend",206,0,206,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Biology","Five-year trend",43.7,1,43.68932,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Chemistry","Five-year trend",49,1,49.029126,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Mathematics","Five-year trend",8.3,1,8.252427,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Physics","Five-year trend",13.1,1,13.106796,TRUE
+"FTNA",2022,"Kimadoi","Boys","div1_3_pct","Five-year trend",34,1,34.042553,TRUE
+"FTNA",2022,"Kimadoi","Girls","div1_3_pct","Five-year trend",17,1,16.964286,TRUE
+"FTNA",2023,"Kimadoi","All","absent_pct","Five-year trend",11.2,1,11.19403,TRUE
+"FTNA",2023,"Kimadoi","All","div0","Five-year trend",51,0,51,TRUE
+"FTNA",2023,"Kimadoi","All","div1","Five-year trend",11,0,11,TRUE
+"FTNA",2023,"Kimadoi","All","div1_3_pct","Five-year trend",18.9,1,18.907563,TRUE
+"FTNA",2023,"Kimadoi","All","div2","Five-year trend",13,0,13,TRUE
+"FTNA",2023,"Kimadoi","All","div3","Five-year trend",21,0,21,TRUE
+"FTNA",2023,"Kimadoi","All","div4","Five-year trend",142,0,142,TRUE
+"FTNA",2023,"Kimadoi","All","gpa","Five-year trend",4.1157,4,4.1157,TRUE
+"FTNA",2023,"Kimadoi","All","pass_pct","Five-year trend",78.6,1,78.571429,TRUE
+"FTNA",2023,"Kimadoi","All","sat","Five-year trend",238,0,238,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Biology","Five-year trend",47.8,1,47.844828,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Chemistry","Five-year trend",20.3,1,20.253165,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Mathematics","Five-year trend",20.4,1,20.425532,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Physics","Five-year trend",14.7,1,14.732143,TRUE
+"FTNA",2023,"Kimadoi","Boys","div1_3_pct","Five-year trend",24.6,1,24.576271,TRUE
+"FTNA",2023,"Kimadoi","Girls","div1_3_pct","Five-year trend",13.3,1,13.333333,TRUE
+"FTNA",2024,"Kimadoi","All","absent_pct","Five-year trend",18.1,1,18.076923,TRUE
+"FTNA",2024,"Kimadoi","All","core7_gpa","Five-year trend",4.179,4,4.179043,TRUE
+"FTNA",2024,"Kimadoi","All","div0","Five-year trend",21,0,21,TRUE
+"FTNA",2024,"Kimadoi","All","div1","Five-year trend",13,0,13,TRUE
+"FTNA",2024,"Kimadoi","All","div1_3_pct","Five-year trend",26.8,1,26.760563,TRUE
+"FTNA",2024,"Kimadoi","All","div2","Five-year trend",17,0,17,TRUE
+"FTNA",2024,"Kimadoi","All","div3","Five-year trend",27,0,27,TRUE
+"FTNA",2024,"Kimadoi","All","div4","Five-year trend",135,0,135,TRUE
+"FTNA",2024,"Kimadoi","All","gpa","Five-year trend",3.9148,4,3.9148,TRUE
+"FTNA",2024,"Kimadoi","All","pass_pct","Five-year trend",90.1,1,90.140845,TRUE
+"FTNA",2024,"Kimadoi","All","sat","Five-year trend",213,0,213,TRUE
+"FTNA",2024,"Kimadoi","All","subject_pass_pct: Biology","Five-year trend",33.3,1,33.333333,TRUE
+"FTNA",2024,"Kimadoi","All","subject_pass_pct: Chemistry","Five-year trend",30,1,30.046948,TRUE
+"FTNA",2024,"Kimadoi","All","subject_pass_pct: Mathematics","Five-year trend",14.6,1,14.553991,TRUE
+"FTNA",2024,"Kimadoi","All","subject_pass_pct: Physics","Five-year trend",29.6,1,29.577465,TRUE
+"FTNA",2024,"Kimadoi","Boys","div1_3_pct","Five-year trend",30.3,1,30.30303,TRUE
+"FTNA",2024,"Kimadoi","Girls","div1_3_pct","Five-year trend",23.7,1,23.684211,TRUE
+"FTNA",2025,"Kimadoi","All","absent_pct","Five-year trend",9.2,1,9.230769,TRUE
+"FTNA",2025,"Kimadoi","All","core7_gpa","Five-year trend",4.2123,4,4.212271,TRUE
+"FTNA",2025,"Kimadoi","All","div0","Five-year trend",20,0,20,TRUE
+"FTNA",2025,"Kimadoi","All","div1","Five-year trend",9,0,9,TRUE
+"FTNA",2025,"Kimadoi","All","div1_3_pct","Five-year trend",33.3,1,33.333333,TRUE
+"FTNA",2025,"Kimadoi","All","div2","Five-year trend",16,0,16,TRUE
+"FTNA",2025,"Kimadoi","All","div3","Five-year trend",34,0,34,TRUE
+"FTNA",2025,"Kimadoi","All","div4","Five-year trend",98,0,98,TRUE
+"FTNA",2025,"Kimadoi","All","gpa","Five-year trend",3.8745,4,3.8745,TRUE
+"FTNA",2025,"Kimadoi","All","pass_pct","Five-year trend",88.7,1,88.700565,TRUE
+"FTNA",2025,"Kimadoi","All","sat","Five-year trend",177,0,177,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Biology","Five-year trend",37.9,1,37.853107,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Chemistry","Five-year trend",29.4,1,29.378531,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Mathematics","Five-year trend",22,1,22.033898,TRUE
+"FTNA",2025,"Kimadoi","All","subject_pass_pct: Physics","Five-year trend",24.3,1,24.293785,TRUE
+"FTNA",2025,"Kimadoi","Boys","div1_3_pct","Five-year trend",45.9,1,45.945946,TRUE
+"FTNA",2025,"Kimadoi","Girls","div1_3_pct","Five-year trend",24.3,1,24.271845,TRUE
+"FTNA",2026,"Kimadoi","All","absent_pct","Five-year trend",8.4,1,8.415842,TRUE
+"FTNA",2026,"Kimadoi","All","core7_gpa","Five-year trend",4.2399,4,4.239914,TRUE
+"FTNA",2026,"Kimadoi","All","div0","Five-year trend",10,0,10,TRUE
+"FTNA",2026,"Kimadoi","All","div1","Five-year trend",15,0,15,TRUE
+"FTNA",2026,"Kimadoi","All","div1_3_pct","Five-year trend",37.8,1,37.837838,TRUE
+"FTNA",2026,"Kimadoi","All","div2","Five-year trend",17,0,17,TRUE
+"FTNA",2026,"Kimadoi","All","div3","Five-year trend",38,0,38,TRUE
+"FTNA",2026,"Kimadoi","All","div4","Five-year trend",105,0,105,TRUE
+"FTNA",2026,"Kimadoi","All","gpa","Five-year trend",3.7761,4,3.7761,TRUE
+"FTNA",2026,"Kimadoi","All","pass_pct","Five-year trend",94.6,1,94.594595,TRUE
+"FTNA",2026,"Kimadoi","All","sat","Five-year trend",185,0,185,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Biology","Five-year trend",29.3,1,29.347826,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Chemistry","Five-year trend",8.7,1,8.695652,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Mathematics","Five-year trend",16.3,1,16.304348,TRUE
+"FTNA",2026,"Kimadoi","All","subject_pass_pct: Physics","Five-year trend",12,1,11.956522,TRUE
+"FTNA",2026,"Kimadoi","Boys","div1_3_pct","Five-year trend",31.2,1,31.168831,TRUE
+"FTNA",2026,"Kimadoi","Girls","div1_3_pct","Five-year trend",42.6,1,42.592593,TRUE
+"FTNA",2022,"Kimadoi","All","div1_3","Form Two to Form Four",51,0,51,TRUE
+"FTNA",2022,"Kimadoi","All","div1_3_pct","Form Two to Form Four",24.8,1,24.757282,TRUE
+"FTNA",2022,"Kimadoi","All","sat","Form Two to Form Four",206,0,206,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Biology","Form Two to Form Four",43.7,1,43.68932,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Chemistry","Form Two to Form Four",49,1,49.029126,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Civics","Form Two to Form Four",26.2,1,26.213592,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: English","Form Two to Form Four",46.1,1,46.116505,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Geography","Form Two to Form Four",62.1,1,62.135922,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: History","Form Two to Form Four",63.6,1,63.592233,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Islamic Knowledge","Form Two to Form Four",48.6,1,48.611111,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Kiswahili","Form Two to Form Four",98.1,1,98.058252,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Mathematics","Form Two to Form Four",8.3,1,8.252427,TRUE
+"FTNA",2022,"Kimadoi","All","subject_pass_pct: Physics","Form Two to Form Four",13.1,1,13.106796,TRUE
+"FTNA",2022,"Kimadoi","Boys","csee_sat_per_100_passed","Form Two to Form Four",71,0,70.588235,TRUE
+"FTNA",2022,"Kimadoi","Girls","csee_sat_per_100_passed","Form Two to Form Four",90,0,89.795918,TRUE
+"FTNA",2023,"Kimadoi","All","div1_3","Form Two to Form Four",45,0,45,TRUE
+"FTNA",2023,"Kimadoi","All","div1_3_pct","Form Two to Form Four",18.9,1,18.907563,TRUE
+"FTNA",2023,"Kimadoi","All","sat","Form Two to Form Four",238,0,238,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Biology","Form Two to Form Four",47.8,1,47.844828,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Chemistry","Form Two to Form Four",20.3,1,20.253165,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Civics","Form Two to Form Four",35.2,1,35.193133,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: English","Form Two to Form Four",54.9,1,54.935622,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Geography","Form Two to Form Four",40.3,1,40.343348,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: History","Form Two to Form Four",28,1,28.017241,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Islamic Knowledge","Form Two to Form Four",55.8,1,55.789474,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Kiswahili","Form Two to Form Four",96.2,1,96.202532,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Mathematics","Form Two to Form Four",20.4,1,20.425532,TRUE
+"FTNA",2023,"Kimadoi","All","subject_pass_pct: Physics","Form Two to Form Four",14.7,1,14.732143,TRUE
+"FTNA",2023,"Kimadoi","Boys","csee_sat_per_100_passed","Form Two to Form Four",72,0,72.043011,TRUE
+"FTNA",2023,"Kimadoi","Girls","csee_sat_per_100_passed","Form Two to Form Four",88,0,88.297872,TRUE
+"CSEE",2024,"Kimadoi","All","div1_3","Form Two to Form Four",91,0,91,TRUE
+"CSEE",2024,"Kimadoi","All","div1_3_pct","Form Two to Form Four",61.5,1,61.486486,TRUE
+"CSEE",2024,"Kimadoi","All","sat","Form Two to Form Four",148,0,148,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Biology","Form Two to Form Four",87.2,1,87.162162,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Chemistry","Form Two to Form Four",100,1,100,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Civics","Form Two to Form Four",94.6,1,94.594595,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: English","Form Two to Form Four",91.9,1,91.891892,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Geography","Form Two to Form Four",85.1,1,85.135135,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: History","Form Two to Form Four",98,1,97.972973,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Islamic Knowledge","Form Two to Form Four",96.4,1,96.363636,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Kiswahili","Form Two to Form Four",100,1,100,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Mathematics","Form Two to Form Four",16.2,1,16.216216,TRUE
+"CSEE",2024,"Kimadoi","All","subject_pass_pct: Physics","Form Two to Form Four",80,1,80,TRUE
+"CSEE",2024,"Kimadoi","All","subject_sat: Chemistry","Form Two to Form Four",51,0,51,TRUE
+"CSEE",2024,"Kimadoi","All","subject_sat: Islamic Knowledge","Form Two to Form Four",55,0,55,TRUE
+"CSEE",2024,"Kimadoi","All","subject_sat: Physics","Form Two to Form Four",40,0,40,TRUE
+"CSEE",2025,"Kimadoi","All","div1_3","Form Two to Form Four",87,0,87,TRUE
+"CSEE",2025,"Kimadoi","All","div1_3_pct","Form Two to Form Four",58,1,58,TRUE
+"CSEE",2025,"Kimadoi","All","sat","Form Two to Form Four",150,0,150,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Biology","Form Two to Form Four",75.3,1,75.333333,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Chemistry","Form Two to Form Four",100,1,100,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Civics","Form Two to Form Four",90.7,1,90.666667,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: English","Form Two to Form Four",74,1,74,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Geography","Form Two to Form Four",93.3,1,93.333333,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: History","Form Two to Form Four",98,1,98,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Islamic Knowledge","Form Two to Form Four",98.6,1,98.591549,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Kiswahili","Form Two to Form Four",100,1,100,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Mathematics","Form Two to Form Four",22.7,1,22.666667,TRUE
+"CSEE",2025,"Kimadoi","All","subject_pass_pct: Physics","Form Two to Form Four",100,1,100,TRUE
+"CSEE",2025,"Kimadoi","All","subject_sat: Chemistry","Form Two to Form Four",43,0,43,TRUE
+"CSEE",2025,"Kimadoi","All","subject_sat: Islamic Knowledge","Form Two to Form Four",71,0,71,TRUE
+"CSEE",2025,"Kimadoi","All","subject_sat: Physics","Form Two to Form Four",43,0,43,TRUE

@@ -1,0 +1,6 @@
+# Never commit downloaded pages or student-level files
+*.htm
+*.html
+students*.csv
+.Rhistory
+.RData

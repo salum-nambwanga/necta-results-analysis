@@ -1,0 +1,502 @@
+report,exam,year,area,sex,measure,reported,decimals
+District 2026,FTNA,2026,Margareta Naseau,All,sat,107.0,0
+District 2026,FTNA,2026,Margareta Naseau,All,gpa,1.6369,4
+District 2026,FTNA,2026,Margareta Naseau,All,div1_pct,90.7,1
+District 2026,FTNA,2026,Margareta Naseau,All,div2_pct,8.4,1
+District 2026,FTNA,2026,Margareta Naseau,All,div3_pct,0.9,1
+District 2026,FTNA,2026,Margareta Naseau,All,div4_pct,0.0,1
+District 2026,FTNA,2026,Margareta Naseau,All,div0_pct,0.0,1
+District 2026,FTNA,2026,Margareta Naseau,All,div1_3_pct,100.0,1
+District 2026,FTNA,2026,Margareta Naseau,All,pass_pct,100.0,1
+District 2026,FTNA,2026,Ipamuda,All,sat,39.0,0
+District 2026,FTNA,2026,Ipamuda,All,gpa,3.3083,4
+District 2026,FTNA,2026,Ipamuda,All,div1_pct,2.6,1
+District 2026,FTNA,2026,Ipamuda,All,div2_pct,28.2,1
+District 2026,FTNA,2026,Ipamuda,All,div3_pct,38.5,1
+District 2026,FTNA,2026,Ipamuda,All,div4_pct,28.2,1
+District 2026,FTNA,2026,Ipamuda,All,div0_pct,2.6,1
+District 2026,FTNA,2026,Ipamuda,All,div1_3_pct,69.2,1
+District 2026,FTNA,2026,Ipamuda,All,pass_pct,97.4,1
+District 2026,FTNA,2026,Kitaraka,All,sat,25.0,0
+District 2026,FTNA,2026,Kitaraka,All,gpa,3.2058,4
+District 2026,FTNA,2026,Kitaraka,All,div1_pct,12.0,1
+District 2026,FTNA,2026,Kitaraka,All,div2_pct,28.0,1
+District 2026,FTNA,2026,Kitaraka,All,div3_pct,20.0,1
+District 2026,FTNA,2026,Kitaraka,All,div4_pct,40.0,1
+District 2026,FTNA,2026,Kitaraka,All,div0_pct,0.0,1
+District 2026,FTNA,2026,Kitaraka,All,div1_3_pct,60.0,1
+District 2026,FTNA,2026,Kitaraka,All,pass_pct,100.0,1
+District 2026,FTNA,2026,Kalangali,All,sat,26.0,0
+District 2026,FTNA,2026,Kalangali,All,gpa,3.2359,4
+District 2026,FTNA,2026,Kalangali,All,div1_pct,23.1,1
+District 2026,FTNA,2026,Kalangali,All,div2_pct,11.5,1
+District 2026,FTNA,2026,Kalangali,All,div3_pct,19.2,1
+District 2026,FTNA,2026,Kalangali,All,div4_pct,46.2,1
+District 2026,FTNA,2026,Kalangali,All,div0_pct,0.0,1
+District 2026,FTNA,2026,Kalangali,All,div1_3_pct,53.8,1
+District 2026,FTNA,2026,Kalangali,All,pass_pct,100.0,1
+District 2026,FTNA,2026,Rungwa,All,sat,36.0,0
+District 2026,FTNA,2026,Rungwa,All,gpa,3.4428,4
+District 2026,FTNA,2026,Rungwa,All,div1_pct,8.3,1
+District 2026,FTNA,2026,Rungwa,All,div2_pct,19.4,1
+District 2026,FTNA,2026,Rungwa,All,div3_pct,22.2,1
+District 2026,FTNA,2026,Rungwa,All,div4_pct,50.0,1
+District 2026,FTNA,2026,Rungwa,All,div0_pct,0.0,1
+District 2026,FTNA,2026,Rungwa,All,div1_3_pct,50.0,1
+District 2026,FTNA,2026,Rungwa,All,pass_pct,100.0,1
+District 2026,FTNA,2026,Kimadoi,All,sat,185.0,0
+District 2026,FTNA,2026,Kimadoi,All,gpa,3.7761,4
+District 2026,FTNA,2026,Kimadoi,All,div1_pct,8.1,1
+District 2026,FTNA,2026,Kimadoi,All,div2_pct,9.2,1
+District 2026,FTNA,2026,Kimadoi,All,div3_pct,20.5,1
+District 2026,FTNA,2026,Kimadoi,All,div4_pct,56.8,1
+District 2026,FTNA,2026,Kimadoi,All,div0_pct,5.4,1
+District 2026,FTNA,2026,Kimadoi,All,div1_3_pct,37.8,1
+District 2026,FTNA,2026,Kimadoi,All,pass_pct,94.6,1
+District 2026,FTNA,2026,Kalekwa,All,sat,89.0,0
+District 2026,FTNA,2026,Kalekwa,All,gpa,3.6333,4
+District 2026,FTNA,2026,Kalekwa,All,div1_pct,10.1,1
+District 2026,FTNA,2026,Kalekwa,All,div2_pct,6.7,1
+District 2026,FTNA,2026,Kalekwa,All,div3_pct,20.2,1
+District 2026,FTNA,2026,Kalekwa,All,div4_pct,60.7,1
+District 2026,FTNA,2026,Kalekwa,All,div0_pct,2.2,1
+District 2026,FTNA,2026,Kalekwa,All,div1_3_pct,37.1,1
+District 2026,FTNA,2026,Kalekwa,All,pass_pct,97.8,1
+District 2026,FTNA,2026,Kamenyanga,All,sat,63.0,0
+District 2026,FTNA,2026,Kamenyanga,All,gpa,3.6975,4
+District 2026,FTNA,2026,Kamenyanga,All,div1_pct,7.9,1
+District 2026,FTNA,2026,Kamenyanga,All,div2_pct,7.9,1
+District 2026,FTNA,2026,Kamenyanga,All,div3_pct,20.6,1
+District 2026,FTNA,2026,Kamenyanga,All,div4_pct,63.5,1
+District 2026,FTNA,2026,Kamenyanga,All,div0_pct,0.0,1
+District 2026,FTNA,2026,Kamenyanga,All,div1_3_pct,36.5,1
+District 2026,FTNA,2026,Kamenyanga,All,pass_pct,100.0,1
+District 2026,FTNA,2026,Sanjaranda,All,sat,92.0,0
+District 2026,FTNA,2026,Sanjaranda,All,gpa,3.8985,4
+District 2026,FTNA,2026,Sanjaranda,All,div1_pct,3.3,1
+District 2026,FTNA,2026,Sanjaranda,All,div2_pct,7.6,1
+District 2026,FTNA,2026,Sanjaranda,All,div3_pct,21.7,1
+District 2026,FTNA,2026,Sanjaranda,All,div4_pct,56.5,1
+District 2026,FTNA,2026,Sanjaranda,All,div0_pct,10.9,1
+District 2026,FTNA,2026,Sanjaranda,All,div1_3_pct,32.6,1
+District 2026,FTNA,2026,Sanjaranda,All,pass_pct,89.1,1
+District 2026,FTNA,2026,Mitundu,All,sat,109.0,0
+District 2026,FTNA,2026,Mitundu,All,gpa,3.8209,4
+District 2026,FTNA,2026,Mitundu,All,div1_pct,6.4,1
+District 2026,FTNA,2026,Mitundu,All,div2_pct,7.3,1
+District 2026,FTNA,2026,Mitundu,All,div3_pct,18.3,1
+District 2026,FTNA,2026,Mitundu,All,div4_pct,59.6,1
+District 2026,FTNA,2026,Mitundu,All,div0_pct,8.3,1
+District 2026,FTNA,2026,Mitundu,All,div1_3_pct,32.1,1
+District 2026,FTNA,2026,Mitundu,All,pass_pct,91.7,1
+District 2026,FTNA,2026,Handu,All,sat,44.0,0
+District 2026,FTNA,2026,Handu,All,gpa,3.8063,4
+District 2026,FTNA,2026,Handu,All,div1_pct,0.0,1
+District 2026,FTNA,2026,Handu,All,div2_pct,15.9,1
+District 2026,FTNA,2026,Handu,All,div3_pct,15.9,1
+District 2026,FTNA,2026,Handu,All,div4_pct,68.2,1
+District 2026,FTNA,2026,Handu,All,div0_pct,0.0,1
+District 2026,FTNA,2026,Handu,All,div1_3_pct,31.8,1
+District 2026,FTNA,2026,Handu,All,pass_pct,100.0,1
+District 2026,FTNA,2026,Idodyandole,All,sat,42.0,0
+District 2026,FTNA,2026,Idodyandole,All,gpa,3.7528,4
+District 2026,FTNA,2026,Idodyandole,All,div1_pct,4.8,1
+District 2026,FTNA,2026,Idodyandole,All,div2_pct,11.9,1
+District 2026,FTNA,2026,Idodyandole,All,div3_pct,14.3,1
+District 2026,FTNA,2026,Idodyandole,All,div4_pct,66.7,1
+District 2026,FTNA,2026,Idodyandole,All,div0_pct,2.4,1
+District 2026,FTNA,2026,Idodyandole,All,div1_3_pct,31.0,1
+District 2026,FTNA,2026,Idodyandole,All,pass_pct,97.6,1
+District 2026,FTNA,2026,Mgandu,All,sat,71.0,0
+District 2026,FTNA,2026,Mgandu,All,gpa,3.8163,4
+District 2026,FTNA,2026,Mgandu,All,div1_pct,7.0,1
+District 2026,FTNA,2026,Mgandu,All,div2_pct,5.6,1
+District 2026,FTNA,2026,Mgandu,All,div3_pct,16.9,1
+District 2026,FTNA,2026,Mgandu,All,div4_pct,63.4,1
+District 2026,FTNA,2026,Mgandu,All,div0_pct,7.0,1
+District 2026,FTNA,2026,Mgandu,All,div1_3_pct,29.6,1
+District 2026,FTNA,2026,Mgandu,All,pass_pct,93.0,1
+District 2026,FTNA,2026,Itigi Majengo,All,sat,85.0,0
+District 2026,FTNA,2026,Itigi Majengo,All,gpa,3.8713,4
+District 2026,FTNA,2026,Itigi Majengo,All,div1_pct,8.2,1
+District 2026,FTNA,2026,Itigi Majengo,All,div2_pct,3.5,1
+District 2026,FTNA,2026,Itigi Majengo,All,div3_pct,12.9,1
+District 2026,FTNA,2026,Itigi Majengo,All,div4_pct,67.1,1
+District 2026,FTNA,2026,Itigi Majengo,All,div0_pct,8.2,1
+District 2026,FTNA,2026,Itigi Majengo,All,div1_3_pct,24.7,1
+District 2026,FTNA,2026,Itigi Majengo,All,pass_pct,91.8,1
+District 2026,FTNA,2026,Mwamagembe,All,sat,30.0,0
+District 2026,FTNA,2026,Mwamagembe,All,gpa,4.0348,4
+District 2026,FTNA,2026,Mwamagembe,All,div1_pct,6.7,1
+District 2026,FTNA,2026,Mwamagembe,All,div2_pct,0.0,1
+District 2026,FTNA,2026,Mwamagembe,All,div3_pct,10.0,1
+District 2026,FTNA,2026,Mwamagembe,All,div4_pct,70.0,1
+District 2026,FTNA,2026,Mwamagembe,All,div0_pct,13.3,1
+District 2026,FTNA,2026,Mwamagembe,All,div1_3_pct,16.7,1
+District 2026,FTNA,2026,Mwamagembe,All,pass_pct,86.7,1
+District 2026,FTNA,2026,Itigi,All,sat,223.0,0
+District 2026,FTNA,2026,Itigi,All,gpa,4.068,4
+District 2026,FTNA,2026,Itigi,All,div1_pct,1.8,1
+District 2026,FTNA,2026,Itigi,All,div2_pct,3.1,1
+District 2026,FTNA,2026,Itigi,All,div3_pct,11.7,1
+District 2026,FTNA,2026,Itigi,All,div4_pct,76.2,1
+District 2026,FTNA,2026,Itigi,All,div0_pct,7.2,1
+District 2026,FTNA,2026,Itigi,All,div1_3_pct,16.6,1
+District 2026,FTNA,2026,Itigi,All,pass_pct,92.8,1
+District 2026,FTNA,2026,Itigi DC,All,sat,1266.0,0
+District 2026,FTNA,2026,Itigi DC,All,registered,1412.0,0
+District 2026,FTNA,2026,Itigi DC,All,absent,146.0,0
+District 2026,FTNA,2026,Itigi DC,All,absent_pct,10.3,1
+District 2026,FTNA,2026,Itigi DC,All,div1,169.0,0
+District 2026,FTNA,2026,Itigi DC,All,div1_3,483.0,0
+District 2026,FTNA,2026,Itigi DC,All,div4,718.0,0
+District 2026,FTNA,2026,Itigi DC,All,div1_3_pct,38.15,2
+District 2026,FTNA,2026,Itigi DC,All,pass_pct,94.87,2
+District 2026,FTNA,2026,Itigi DC,All,division_gpa,3.3191,4
+District 2026,FTNA,2026,Itigi DC,All,subject_gpa,3.8914,4
+District 2026,FTNA,2026,Itigi DC,All,gpa,3.6053,4
+District 2026,FTNA,2026,Itigi DC without Margareta Naseau,All,div1_3_pct,32.4,1
+District 2026,FTNA,2026,Margareta Naseau,All,share_of_district_div1_pct,57.4,1
+District 2026,FTNA,2026,Kimadoi,All,rank_gpa,9.0,0
+District 2026,FTNA,2026,Kimadoi,All,rank_div1_3,6.0,0
+2025 and 2026,FTNA,2025,Kimadoi,All,sat,177.0,0
+2025 and 2026,FTNA,2025,Kimadoi,All,absent_pct,9.2,1
+2025 and 2026,FTNA,2025,Kimadoi,All,div1_pct,5.1,1
+2025 and 2026,FTNA,2025,Kimadoi,All,div2_pct,9.0,1
+2025 and 2026,FTNA,2025,Kimadoi,All,div3_pct,19.2,1
+2025 and 2026,FTNA,2025,Kimadoi,All,div4_pct,55.4,1
+2025 and 2026,FTNA,2025,Kimadoi,All,div0_pct,11.3,1
+2025 and 2026,FTNA,2025,Kimadoi,All,div1_3_pct,33.3,1
+2025 and 2026,FTNA,2025,Kimadoi,All,pass_pct,88.7,1
+2025 and 2026,FTNA,2025,Kimadoi,All,gpa,3.8745,4
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: Kiswahili,96.0,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: English,75.7,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: Islamic Knowledge,59.3,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: History,63.3,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: Geography,48.0,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: Physics,24.3,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: Biology,37.9,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: Chemistry,29.4,1
+2025 and 2026,FTNA,2025,Kimadoi,All,subject_pass_pct: Mathematics,22.0,1
+2025 and 2026,FTNA,2025,Itigi DC,All,sat,1497.0,0
+2025 and 2026,FTNA,2025,Itigi DC,All,absent_pct,18.7,1
+2025 and 2026,FTNA,2025,Itigi DC,All,div1_pct,11.3,1
+2025 and 2026,FTNA,2025,Itigi DC,All,div2_pct,7.3,1
+2025 and 2026,FTNA,2025,Itigi DC,All,div3_pct,15.7,1
+2025 and 2026,FTNA,2025,Itigi DC,All,div4_pct,54.4,1
+2025 and 2026,FTNA,2025,Itigi DC,All,div0_pct,11.2,1
+2025 and 2026,FTNA,2025,Itigi DC,All,div1_3_pct,34.3,1
+2025 and 2026,FTNA,2025,Itigi DC,All,pass_pct,88.8,1
+2025 and 2026,FTNA,2025,Itigi DC,All,gpa,3.7472,4
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: Kiswahili,97.0,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: English,75.4,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: Islamic Knowledge,52.1,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: History,58.0,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: Geography,58.0,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: Physics,27.7,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: Biology,46.3,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: Chemistry,38.8,1
+2025 and 2026,FTNA,2025,Itigi DC,All,subject_pass_pct: Mathematics,26.2,1
+2025 and 2026,FTNA,2025,Kimadoi,Girls,div1_3_pct,24.3,1
+2025 and 2026,FTNA,2025,Kimadoi,Boys,div1_3_pct,45.9,1
+2025 and 2026,FTNA,2025,Itigi DC,Girls,div1_3_pct,26.5,1
+2025 and 2026,FTNA,2025,Itigi DC,Boys,div1_3_pct,43.7,1
+2025 and 2026,FTNA,2025,Kimadoi,Girls,subject_pass_pct: Chemistry,16.5,1
+2025 and 2026,FTNA,2025,Kimadoi,Boys,subject_pass_pct: Chemistry,47.3,1
+2025 and 2026,FTNA,2025,Kimadoi,Girls,subject_pass_pct: Physics,12.6,1
+2025 and 2026,FTNA,2025,Kimadoi,Boys,subject_pass_pct: Physics,40.5,1
+2025 and 2026,FTNA,2025,Kimadoi,Girls,subject_pass_pct: Mathematics,12.6,1
+2025 and 2026,FTNA,2025,Kimadoi,Boys,subject_pass_pct: Mathematics,35.1,1
+2025 and 2026,FTNA,2025,Kimadoi,Girls,subject_pass_pct: Biology,30.1,1
+2025 and 2026,FTNA,2025,Kimadoi,Boys,subject_pass_pct: Biology,48.6,1
+2025 and 2026,FTNA,2025,Kimadoi,Girls,subject_pass_pct: Geography,34.0,1
+2025 and 2026,FTNA,2025,Kimadoi,Boys,subject_pass_pct: Geography,67.6,1
+2025 and 2026,FTNA,2025,Margareta Naseau,All,gpa,1.5869,4
+2025 and 2026,FTNA,2025,Margareta Naseau,All,div1_3_pct,100.0,1
+2025 and 2026,FTNA,2025,Margareta Naseau,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2025,Kitaraka,All,gpa,4.1158,4
+2025 and 2026,FTNA,2025,Kitaraka,All,div1_3_pct,12.8,1
+2025 and 2026,FTNA,2025,Kitaraka,All,pass_pct,89.4,1
+2025 and 2026,FTNA,2025,Ipamuda,All,gpa,3.4119,4
+2025 and 2026,FTNA,2025,Ipamuda,All,div1_3_pct,57.6,1
+2025 and 2026,FTNA,2025,Ipamuda,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2025,Rungwa,All,gpa,3.7355,4
+2025 and 2026,FTNA,2025,Rungwa,All,div1_3_pct,40.6,1
+2025 and 2026,FTNA,2025,Rungwa,All,pass_pct,96.9,1
+2025 and 2026,FTNA,2025,Kalekwa,All,gpa,3.5553,4
+2025 and 2026,FTNA,2025,Kalekwa,All,div1_3_pct,48.6,1
+2025 and 2026,FTNA,2025,Kalekwa,All,pass_pct,97.3,1
+2025 and 2026,FTNA,2025,Kamenyanga,All,gpa,3.975,4
+2025 and 2026,FTNA,2025,Kamenyanga,All,div1_3_pct,28.6,1
+2025 and 2026,FTNA,2025,Kamenyanga,All,pass_pct,94.3,1
+2025 and 2026,FTNA,2025,Idodyandole,All,gpa,2.9474,4
+2025 and 2026,FTNA,2025,Idodyandole,All,div1_3_pct,70.3,1
+2025 and 2026,FTNA,2025,Idodyandole,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2025,Handu,All,gpa,4.1865,4
+2025 and 2026,FTNA,2025,Handu,All,div1_3_pct,12.3,1
+2025 and 2026,FTNA,2025,Handu,All,pass_pct,86.3,1
+2025 and 2026,FTNA,2025,Mgandu,All,gpa,3.7932,4
+2025 and 2026,FTNA,2025,Mgandu,All,div1_3_pct,32.7,1
+2025 and 2026,FTNA,2025,Mgandu,All,pass_pct,89.1,1
+2025 and 2026,FTNA,2025,Mitundu,All,gpa,3.9232,4
+2025 and 2026,FTNA,2025,Mitundu,All,div1_3_pct,28.7,1
+2025 and 2026,FTNA,2025,Mitundu,All,pass_pct,81.7,1
+2025 and 2026,FTNA,2025,Itigi Majengo,All,gpa,3.848,4
+2025 and 2026,FTNA,2025,Itigi Majengo,All,div1_3_pct,34.0,1
+2025 and 2026,FTNA,2025,Itigi Majengo,All,pass_pct,90.4,1
+2025 and 2026,FTNA,2025,Sanjaranda,All,gpa,3.8675,4
+2025 and 2026,FTNA,2025,Sanjaranda,All,div1_3_pct,31.4,1
+2025 and 2026,FTNA,2025,Sanjaranda,All,pass_pct,94.3,1
+2025 and 2026,FTNA,2025,Mwamagembe,All,gpa,4.2295,4
+2025 and 2026,FTNA,2025,Mwamagembe,All,div1_3_pct,13.0,1
+2025 and 2026,FTNA,2025,Mwamagembe,All,pass_pct,76.1,1
+2025 and 2026,FTNA,2025,Itigi,All,gpa,4.1941,4
+2025 and 2026,FTNA,2025,Itigi,All,div1_3_pct,17.6,1
+2025 and 2026,FTNA,2025,Itigi,All,pass_pct,81.3,1
+2025 and 2026,FTNA,2026,Kimadoi,All,sat,185.0,0
+2025 and 2026,FTNA,2026,Kimadoi,All,absent_pct,8.4,1
+2025 and 2026,FTNA,2026,Kimadoi,All,div1_pct,8.1,1
+2025 and 2026,FTNA,2026,Kimadoi,All,div2_pct,9.2,1
+2025 and 2026,FTNA,2026,Kimadoi,All,div3_pct,20.5,1
+2025 and 2026,FTNA,2026,Kimadoi,All,div4_pct,56.8,1
+2025 and 2026,FTNA,2026,Kimadoi,All,div0_pct,5.4,1
+2025 and 2026,FTNA,2026,Kimadoi,All,div1_3_pct,37.8,1
+2025 and 2026,FTNA,2026,Kimadoi,All,pass_pct,94.6,1
+2025 and 2026,FTNA,2026,Kimadoi,All,gpa,3.7761,4
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Kiswahili,98.9,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: History of Tanzania and Ethics,72.8,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: English,70.7,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Islamic Knowledge,61.5,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Business Studies,67.9,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: History,57.4,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Geography,56.5,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Physics,12.0,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Biology,29.3,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Chemistry,8.7,1
+2025 and 2026,FTNA,2026,Kimadoi,All,subject_pass_pct: Mathematics,16.3,1
+2025 and 2026,FTNA,2026,Itigi DC,All,sat,1266.0,0
+2025 and 2026,FTNA,2026,Itigi DC,All,absent_pct,10.3,1
+2025 and 2026,FTNA,2026,Itigi DC,All,div1_pct,13.3,1
+2025 and 2026,FTNA,2026,Itigi DC,All,div2_pct,8.4,1
+2025 and 2026,FTNA,2026,Itigi DC,All,div3_pct,16.4,1
+2025 and 2026,FTNA,2026,Itigi DC,All,div4_pct,56.7,1
+2025 and 2026,FTNA,2026,Itigi DC,All,div0_pct,5.1,1
+2025 and 2026,FTNA,2026,Itigi DC,All,div1_3_pct,38.2,1
+2025 and 2026,FTNA,2026,Itigi DC,All,pass_pct,94.9,1
+2025 and 2026,FTNA,2026,Itigi DC,All,gpa,3.6053,4
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Kiswahili,98.7,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: History of Tanzania and Ethics,76.3,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: English,69.2,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Islamic Knowledge,64.7,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Business Studies,61.9,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: History,61.3,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Geography,58.2,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Physics,45.3,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Biology,40.7,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Chemistry,23.5,1
+2025 and 2026,FTNA,2026,Itigi DC,All,subject_pass_pct: Mathematics,22.2,1
+2025 and 2026,FTNA,2026,Kimadoi,Girls,div1_3_pct,42.6,1
+2025 and 2026,FTNA,2026,Kimadoi,Boys,div1_3_pct,31.2,1
+2025 and 2026,FTNA,2026,Itigi DC,Girls,div1_3_pct,30.6,1
+2025 and 2026,FTNA,2026,Itigi DC,Boys,div1_3_pct,47.1,1
+2025 and 2026,FTNA,2026,Kimadoi,Girls,subject_pass_pct: Chemistry,5.6,1
+2025 and 2026,FTNA,2026,Kimadoi,Boys,subject_pass_pct: Chemistry,13.2,1
+2025 and 2026,FTNA,2026,Kimadoi,Girls,subject_pass_pct: Physics,8.3,1
+2025 and 2026,FTNA,2026,Kimadoi,Boys,subject_pass_pct: Physics,17.1,1
+2025 and 2026,FTNA,2026,Kimadoi,Girls,subject_pass_pct: Mathematics,13.9,1
+2025 and 2026,FTNA,2026,Kimadoi,Boys,subject_pass_pct: Mathematics,19.7,1
+2025 and 2026,FTNA,2026,Kimadoi,Girls,subject_pass_pct: Biology,29.6,1
+2025 and 2026,FTNA,2026,Kimadoi,Boys,subject_pass_pct: Biology,28.9,1
+2025 and 2026,FTNA,2026,Kimadoi,Girls,subject_pass_pct: Geography,58.3,1
+2025 and 2026,FTNA,2026,Kimadoi,Boys,subject_pass_pct: Geography,53.9,1
+2025 and 2026,FTNA,2026,Margareta Naseau,All,gpa,1.6369,4
+2025 and 2026,FTNA,2026,Margareta Naseau,All,div1_3_pct,100.0,1
+2025 and 2026,FTNA,2026,Margareta Naseau,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2026,Kitaraka,All,gpa,3.2058,4
+2025 and 2026,FTNA,2026,Kitaraka,All,div1_3_pct,60.0,1
+2025 and 2026,FTNA,2026,Kitaraka,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2026,Kalangali,All,gpa,3.2359,4
+2025 and 2026,FTNA,2026,Kalangali,All,div1_3_pct,53.8,1
+2025 and 2026,FTNA,2026,Kalangali,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2026,Ipamuda,All,gpa,3.3083,4
+2025 and 2026,FTNA,2026,Ipamuda,All,div1_3_pct,69.2,1
+2025 and 2026,FTNA,2026,Ipamuda,All,pass_pct,97.4,1
+2025 and 2026,FTNA,2026,Rungwa,All,gpa,3.4428,4
+2025 and 2026,FTNA,2026,Rungwa,All,div1_3_pct,50.0,1
+2025 and 2026,FTNA,2026,Rungwa,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2026,Kalekwa,All,gpa,3.6333,4
+2025 and 2026,FTNA,2026,Kalekwa,All,div1_3_pct,37.1,1
+2025 and 2026,FTNA,2026,Kalekwa,All,pass_pct,97.8,1
+2025 and 2026,FTNA,2026,Kamenyanga,All,gpa,3.6975,4
+2025 and 2026,FTNA,2026,Kamenyanga,All,div1_3_pct,36.5,1
+2025 and 2026,FTNA,2026,Kamenyanga,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2026,Idodyandole,All,gpa,3.7528,4
+2025 and 2026,FTNA,2026,Idodyandole,All,div1_3_pct,31.0,1
+2025 and 2026,FTNA,2026,Idodyandole,All,pass_pct,97.6,1
+2025 and 2026,FTNA,2026,Handu,All,gpa,3.8063,4
+2025 and 2026,FTNA,2026,Handu,All,div1_3_pct,31.8,1
+2025 and 2026,FTNA,2026,Handu,All,pass_pct,100.0,1
+2025 and 2026,FTNA,2026,Mgandu,All,gpa,3.8163,4
+2025 and 2026,FTNA,2026,Mgandu,All,div1_3_pct,29.6,1
+2025 and 2026,FTNA,2026,Mgandu,All,pass_pct,93.0,1
+2025 and 2026,FTNA,2026,Mitundu,All,gpa,3.8209,4
+2025 and 2026,FTNA,2026,Mitundu,All,div1_3_pct,32.1,1
+2025 and 2026,FTNA,2026,Mitundu,All,pass_pct,91.7,1
+2025 and 2026,FTNA,2026,Itigi Majengo,All,gpa,3.8713,4
+2025 and 2026,FTNA,2026,Itigi Majengo,All,div1_3_pct,24.7,1
+2025 and 2026,FTNA,2026,Itigi Majengo,All,pass_pct,91.8,1
+2025 and 2026,FTNA,2026,Sanjaranda,All,gpa,3.8985,4
+2025 and 2026,FTNA,2026,Sanjaranda,All,div1_3_pct,32.6,1
+2025 and 2026,FTNA,2026,Sanjaranda,All,pass_pct,89.1,1
+2025 and 2026,FTNA,2026,Mwamagembe,All,gpa,4.0348,4
+2025 and 2026,FTNA,2026,Mwamagembe,All,div1_3_pct,16.7,1
+2025 and 2026,FTNA,2026,Mwamagembe,All,pass_pct,86.7,1
+2025 and 2026,FTNA,2026,Itigi,All,gpa,4.068,4
+2025 and 2026,FTNA,2026,Itigi,All,div1_3_pct,16.6,1
+2025 and 2026,FTNA,2026,Itigi,All,pass_pct,92.8,1
+2025 and 2026,FTNA,2025,Kimadoi,All,rank_gpa,9.0,0
+Five-year trend,FTNA,2022,Kimadoi,All,sat,206.0,0
+Five-year trend,FTNA,2022,Kimadoi,All,absent_pct,6.4,1
+Five-year trend,FTNA,2022,Kimadoi,All,gpa,3.9727,4
+Five-year trend,FTNA,2022,Kimadoi,All,pass_pct,88.8,1
+Five-year trend,FTNA,2022,Kimadoi,All,div1_3_pct,24.8,1
+Five-year trend,FTNA,2022,Kimadoi,All,div1,10.0,0
+Five-year trend,FTNA,2022,Kimadoi,All,div2,13.0,0
+Five-year trend,FTNA,2022,Kimadoi,All,div3,28.0,0
+Five-year trend,FTNA,2022,Kimadoi,All,div4,132.0,0
+Five-year trend,FTNA,2022,Kimadoi,All,div0,23.0,0
+Five-year trend,FTNA,2022,Kimadoi,Girls,div1_3_pct,17.0,1
+Five-year trend,FTNA,2022,Kimadoi,Boys,div1_3_pct,34.0,1
+Five-year trend,FTNA,2022,Kimadoi,All,subject_pass_pct: Mathematics,8.3,1
+Five-year trend,FTNA,2022,Kimadoi,All,subject_pass_pct: Physics,13.1,1
+Five-year trend,FTNA,2022,Kimadoi,All,subject_pass_pct: Chemistry,49.0,1
+Five-year trend,FTNA,2022,Kimadoi,All,subject_pass_pct: Biology,43.7,1
+Five-year trend,FTNA,2023,Kimadoi,All,sat,238.0,0
+Five-year trend,FTNA,2023,Kimadoi,All,absent_pct,11.2,1
+Five-year trend,FTNA,2023,Kimadoi,All,gpa,4.1157,4
+Five-year trend,FTNA,2023,Kimadoi,All,pass_pct,78.6,1
+Five-year trend,FTNA,2023,Kimadoi,All,div1_3_pct,18.9,1
+Five-year trend,FTNA,2023,Kimadoi,All,div1,11.0,0
+Five-year trend,FTNA,2023,Kimadoi,All,div2,13.0,0
+Five-year trend,FTNA,2023,Kimadoi,All,div3,21.0,0
+Five-year trend,FTNA,2023,Kimadoi,All,div4,142.0,0
+Five-year trend,FTNA,2023,Kimadoi,All,div0,51.0,0
+Five-year trend,FTNA,2023,Kimadoi,Girls,div1_3_pct,13.3,1
+Five-year trend,FTNA,2023,Kimadoi,Boys,div1_3_pct,24.6,1
+Five-year trend,FTNA,2023,Kimadoi,All,subject_pass_pct: Mathematics,20.4,1
+Five-year trend,FTNA,2023,Kimadoi,All,subject_pass_pct: Physics,14.7,1
+Five-year trend,FTNA,2023,Kimadoi,All,subject_pass_pct: Chemistry,20.3,1
+Five-year trend,FTNA,2023,Kimadoi,All,subject_pass_pct: Biology,47.8,1
+Five-year trend,FTNA,2024,Kimadoi,All,sat,213.0,0
+Five-year trend,FTNA,2024,Kimadoi,All,absent_pct,18.1,1
+Five-year trend,FTNA,2024,Kimadoi,All,gpa,3.9148,4
+Five-year trend,FTNA,2024,Kimadoi,All,pass_pct,90.1,1
+Five-year trend,FTNA,2024,Kimadoi,All,div1_3_pct,26.8,1
+Five-year trend,FTNA,2024,Kimadoi,All,div1,13.0,0
+Five-year trend,FTNA,2024,Kimadoi,All,div2,17.0,0
+Five-year trend,FTNA,2024,Kimadoi,All,div3,27.0,0
+Five-year trend,FTNA,2024,Kimadoi,All,div4,135.0,0
+Five-year trend,FTNA,2024,Kimadoi,All,div0,21.0,0
+Five-year trend,FTNA,2024,Kimadoi,Girls,div1_3_pct,23.7,1
+Five-year trend,FTNA,2024,Kimadoi,Boys,div1_3_pct,30.3,1
+Five-year trend,FTNA,2024,Kimadoi,All,subject_pass_pct: Mathematics,14.6,1
+Five-year trend,FTNA,2024,Kimadoi,All,subject_pass_pct: Physics,29.6,1
+Five-year trend,FTNA,2024,Kimadoi,All,subject_pass_pct: Chemistry,30.0,1
+Five-year trend,FTNA,2024,Kimadoi,All,subject_pass_pct: Biology,33.3,1
+Five-year trend,FTNA,2024,Kimadoi,All,core7_gpa,4.179,4
+Five-year trend,FTNA,2025,Kimadoi,All,sat,177.0,0
+Five-year trend,FTNA,2025,Kimadoi,All,absent_pct,9.2,1
+Five-year trend,FTNA,2025,Kimadoi,All,gpa,3.8745,4
+Five-year trend,FTNA,2025,Kimadoi,All,pass_pct,88.7,1
+Five-year trend,FTNA,2025,Kimadoi,All,div1_3_pct,33.3,1
+Five-year trend,FTNA,2025,Kimadoi,All,div1,9.0,0
+Five-year trend,FTNA,2025,Kimadoi,All,div2,16.0,0
+Five-year trend,FTNA,2025,Kimadoi,All,div3,34.0,0
+Five-year trend,FTNA,2025,Kimadoi,All,div4,98.0,0
+Five-year trend,FTNA,2025,Kimadoi,All,div0,20.0,0
+Five-year trend,FTNA,2025,Kimadoi,Girls,div1_3_pct,24.3,1
+Five-year trend,FTNA,2025,Kimadoi,Boys,div1_3_pct,45.9,1
+Five-year trend,FTNA,2025,Kimadoi,All,subject_pass_pct: Mathematics,22.0,1
+Five-year trend,FTNA,2025,Kimadoi,All,subject_pass_pct: Physics,24.3,1
+Five-year trend,FTNA,2025,Kimadoi,All,subject_pass_pct: Chemistry,29.4,1
+Five-year trend,FTNA,2025,Kimadoi,All,subject_pass_pct: Biology,37.9,1
+Five-year trend,FTNA,2025,Kimadoi,All,core7_gpa,4.2123,4
+Five-year trend,FTNA,2026,Kimadoi,All,sat,185.0,0
+Five-year trend,FTNA,2026,Kimadoi,All,absent_pct,8.4,1
+Five-year trend,FTNA,2026,Kimadoi,All,gpa,3.7761,4
+Five-year trend,FTNA,2026,Kimadoi,All,pass_pct,94.6,1
+Five-year trend,FTNA,2026,Kimadoi,All,div1_3_pct,37.8,1
+Five-year trend,FTNA,2026,Kimadoi,All,div1,15.0,0
+Five-year trend,FTNA,2026,Kimadoi,All,div2,17.0,0
+Five-year trend,FTNA,2026,Kimadoi,All,div3,38.0,0
+Five-year trend,FTNA,2026,Kimadoi,All,div4,105.0,0
+Five-year trend,FTNA,2026,Kimadoi,All,div0,10.0,0
+Five-year trend,FTNA,2026,Kimadoi,Girls,div1_3_pct,42.6,1
+Five-year trend,FTNA,2026,Kimadoi,Boys,div1_3_pct,31.2,1
+Five-year trend,FTNA,2026,Kimadoi,All,subject_pass_pct: Mathematics,16.3,1
+Five-year trend,FTNA,2026,Kimadoi,All,subject_pass_pct: Physics,12.0,1
+Five-year trend,FTNA,2026,Kimadoi,All,subject_pass_pct: Chemistry,8.7,1
+Five-year trend,FTNA,2026,Kimadoi,All,subject_pass_pct: Biology,29.3,1
+Five-year trend,FTNA,2026,Kimadoi,All,core7_gpa,4.2399,4
+Form Two to Form Four,FTNA,2022,Kimadoi,All,sat,206.0,0
+Form Two to Form Four,FTNA,2022,Kimadoi,All,div1_3,51.0,0
+Form Two to Form Four,FTNA,2022,Kimadoi,All,div1_3_pct,24.8,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,sat,148.0,0
+Form Two to Form Four,CSEE,2024,Kimadoi,All,div1_3,91.0,0
+Form Two to Form Four,CSEE,2024,Kimadoi,All,div1_3_pct,61.5,1
+Form Two to Form Four,FTNA,2022,Kimadoi,Girls,csee_sat_per_100_passed,90.0,0
+Form Two to Form Four,FTNA,2022,Kimadoi,Boys,csee_sat_per_100_passed,71.0,0
+Form Two to Form Four,FTNA,2023,Kimadoi,All,sat,238.0,0
+Form Two to Form Four,FTNA,2023,Kimadoi,All,div1_3,45.0,0
+Form Two to Form Four,FTNA,2023,Kimadoi,All,div1_3_pct,18.9,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,sat,150.0,0
+Form Two to Form Four,CSEE,2025,Kimadoi,All,div1_3,87.0,0
+Form Two to Form Four,CSEE,2025,Kimadoi,All,div1_3_pct,58.0,1
+Form Two to Form Four,FTNA,2023,Kimadoi,Girls,csee_sat_per_100_passed,88.0,0
+Form Two to Form Four,FTNA,2023,Kimadoi,Boys,csee_sat_per_100_passed,72.0,0
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Kiswahili,98.1,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Kiswahili,100.0,1
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Kiswahili,96.2,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Kiswahili,100.0,1
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: History,63.6,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: History,98.0,1
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: History,28.0,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: History,98.0,1
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Civics,26.2,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Civics,94.6,1
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Civics,35.2,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Civics,90.7,1
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Geography,62.1,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Geography,85.1,1
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Geography,40.3,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Geography,93.3,1
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: English,46.1,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: English,91.9,1
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: English,54.9,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: English,74.0,1
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Biology,43.7,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Biology,87.2,1
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Biology,47.8,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Biology,75.3,1
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Islamic Knowledge,48.6,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Islamic Knowledge,96.4,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_sat: Islamic Knowledge,55.0,0
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Islamic Knowledge,55.8,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Islamic Knowledge,98.6,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_sat: Islamic Knowledge,71.0,0
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Chemistry,49.0,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Chemistry,100.0,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_sat: Chemistry,51.0,0
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Chemistry,20.3,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Chemistry,100.0,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_sat: Chemistry,43.0,0
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Physics,13.1,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Physics,80.0,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_sat: Physics,40.0,0
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Physics,14.7,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Physics,100.0,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_sat: Physics,43.0,0
+Form Two to Form Four,FTNA,2022,Kimadoi,All,subject_pass_pct: Mathematics,8.3,1
+Form Two to Form Four,CSEE,2024,Kimadoi,All,subject_pass_pct: Mathematics,16.2,1
+Form Two to Form Four,FTNA,2023,Kimadoi,All,subject_pass_pct: Mathematics,20.4,1
+Form Two to Form Four,CSEE,2025,Kimadoi,All,subject_pass_pct: Mathematics,22.7,1
